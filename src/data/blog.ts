@@ -1852,6 +1852,69 @@ export const posts: BlogPost[] = [
       { label: "29 Ekim'de Topraklama Yoksa Ne Olur?", href: '/rehber/29-ekim-elektrikci-topraklama-yok' },
     ],
   },
+  {
+    slug: 'mevlana-mahallesi-dukkan-vitrin-elektrigi',
+    title: 'Mevlana Mahallesi Elektrik Ustası 0506 254 76 78 | Dükkanda Vitrin LED\'i ve Tabela Sigortası Neden Sürekli Atıyor?',
+    description:
+      "Sincan Mevlana Mahallesi'ndeki cadde üstü dükkanlarda vitrin LED'i, tabela hattı ve soğutucu aynı sigortaya binince sık atma başlıyor. Doğru çözüm hat ayrımı. Demir Elektrik: 0506 254 76 78.",
+    keyword: 'Mevlana Mahallesi elektrik ustası',
+    date: '2026-12-04',
+    readingMin: 6,
+    excerpt:
+      "Mevlana Mahallesi'nde market ve küçük dükkanlardan aldığımız çağrıların çoğu aynı tabloda birleşiyor: vitrin LED'i, tabela ve soğutucu aynı sigortadan besleniyor, akşam hepsi birden çalışınca sigorta kalkıyor. Hat ayrımıyla nasıl çözüldüğünü anlatıyoruz.",
+    intro:
+      "Mevlana Mahallesi'nin cadde üzerindeki dükkanlarına gittiğimiz çağrıların önemli bir kısmı akşam saatlerinde başlıyor: tabela yanıyor, vitrin LED şeridi açılıyor, soğutucu da zaten çalışıyor; birkaç dakika içinde sigorta kalkıyor ve dükkan karanlıkta kalıyor. Esnaf çoğu zaman sigortayı büyütmeyi çözüm sanıyor ama sorun genelde sigortada değil, hepsinin aynı hattan beslenmesinde. Sincan tarafında otuz yılı aşan tecrübemizle bu tabloyu Mevlana'daki marketlerde, fırınlarda ve küçük dükkanlarda sık görüyoruz.",
+    sections: [
+      {
+        h: "Dükkanda akşam olunca sigorta neden kalkıyor?",
+        p: [
+          "Kısa cevap: dükkan açılırken çekilmiş eski hat, bugünün yükünü taşıyamıyor. Vitrin LED'i, tabela trafosu ve soğutucu kompresörü aynı 16 amperlik sigortaya bağlıysa, akşam ışıklar yanıp soğutucu devreye girince toplam yük sigortanın taşıyabileceğinin üstüne çıkıyor.",
+          "İkinci sık sebep, tabela trafosunun kalkış anında kısa süreli yüksek akım çekmesi. Soğutucunun kompresörü de aynı anda devreye girerse iki yüksek akım üst üste biner ve sigorta anında atar; oysa ayrı ayrı çalıştıklarında ikisi de sorunsuz çekiyor olabilir.",
+        ],
+      },
+      {
+        h: 'Sigortayı büyütmek çözüm mü?',
+        p: [
+          "Hayır, sigortayı büyütmek riski artırır. Sigorta, üstündeki kabloyu korumak için oradadır; kablo 1,5 mm² ise ve onu taşıyabileceğinden daha yüksek amperli bir sigortayla değiştirirseniz, kablo aşırı ısınsa da sigorta bunu fark etmeden akımı geçirmeye devam eder. Bu, görünmeyen bir yangın riskidir.",
+          "Doğru çözüm, yükü ayırmaktır. Geçen ay Mevlana'da baktığımız bir markette vitrin LED'ini ve tabelayı ayrı bir gruba, soğutucuyu kendi hattına aldık; her biri kendi akımını kullanınca sigorta bir daha atmadı, hiçbir parça büyütmedik.",
+        ],
+      },
+      {
+        h: "Tabela trafosu ve LED sürücüsü neden önemli?",
+        p: [
+          'Vitrin şerit LED\'i düşük voltajla çalışır ve bunu sağlayan bir sürücü (trafo) gerekir; ucuz ya da yetersiz güçte bir sürücü hem LED\'in ömrünü kısaltır hem de ısınarak kendi kendine arıza çıkarır. Sürücüyü LED şeridin toplam wattajına göre, biraz payla seçmek gerekir.',
+          "Tabela trafoları da benzer şekilde markaya göre değil, çektiği akıma göre doğru sigorta ve kesitle beslenmeli. Mevlana'daki bir fırında tabela geceleri kendiliğinden sönüp yanıyordu; sebep trafonun ısınıp termik korumaya girmesiydi, daha güçlü ve doğru kesitle beslenen bir trafoyla sorun bitti.",
+        ],
+      },
+      {
+        h: "Market ve lokantalarda soğutucu hattı neden ayrı olmalı?",
+        p: [
+          "Soğutucu ve derin dondurucu, kompresör her devreye girdiğinde kısa süreli yüksek akım çeker; bu hat başka bir cihazla paylaşılırsa hem sigorta sık atar hem de gıda bozulma riski doğar. Bu yüzden soğutucuyu her zaman kendi sigortasına, mümkünse kaçak akım rölesi korumalı ayrı bir gruba alıyoruz.",
+          "Bir soğutucunun sürekli attırdığı sigorta, bazen soğutucunun kendi arızasını da gizleyebilir; biz önce hattı ayırıp ölçüyor, sigorta hâlâ atıyorsa sorunun cihazda olduğunu söylüyoruz.",
+        ],
+      },
+      {
+        h: 'Mevlana\'daki dükkanınıza nasıl geliyoruz?',
+        p: [
+          "Menderes'teki dükkanımızdan Mevlana'ya kısa sürede ulaşıyoruz; dükkanın çalışma saatini bozmadan, uygun saatte geliyoruz. Panoyu ve hatları kontrol edip hangi cihazın nereden beslendiğini görüyor, net fiyatı söyleyip onayınızla hat ayrımını yapıyoruz.",
+          "08:00-23:00 arası her gün 0506 254 76 78'den arayabilirsiniz; dükkanın hangi saatte sigorta attığını söylerseniz yanımıza doğru malzemeyi alıp geliyoruz.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Mevlana Mahallesi'nde dükkanımda sigorta akşamları neden atıyor?", a: 'Genelde vitrin LED\'i, tabela ve soğutucu aynı sigortadan besleniyor olur; akşam hepsi birlikte çalışınca yük sigortanın sınırını aşar. Hatları ayırmak kalıcı çözümdür.' },
+      { q: 'Sigortayı daha yüksek amperli olanla değiştirsem yeter mi?', a: 'Hayır, bu kabloyu korumasız bırakır ve yangın riski taşır. Doğru olan sigortayı büyütmek değil, yükü ayrı hatlara bölmektir.' },
+      { q: 'Vitrin LED şeridi neden sık arızalanıyor?', a: 'Çoğu zaman sebep yetersiz güçte bir sürücü/trafodur; LED\'in toplam wattajına göre doğru seçilmiş bir sürücüyle bu sorun genelde bitiyor.' },
+      { q: "Mevlana'daki dükkanıma akşam saatinde gelebilir misiniz?", a: "Evet, 08:00-23:00 arası her gün çağrı alıyoruz. 0506 254 76 78'den arayıp durumu kısaca anlatırsanız yanımıza doğru malzemeyi alıp geliyoruz." },
+    ],
+    related: [
+      { label: 'Mevlana Mahallesi Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/mevlana-elektrikci' },
+      { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
+      { label: 'Mağaza Elektrik Tesisatı', href: '/hizmetler/magaza-elektrik-tesisati' },
+      { label: 'Elektrik Pano Montajı', href: '/hizmetler/elektrik-pano-montaji' },
+      { label: "Fevzi Çakmak'ta Market ve Lokantada Soğutucu Sigortası", href: '/rehber/fevzi-cakmak-market-sogutucu-kacak-akim' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
