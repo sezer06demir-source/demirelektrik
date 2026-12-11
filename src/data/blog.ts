@@ -1915,6 +1915,69 @@ export const posts: BlogPost[] = [
       { label: "Fevzi Çakmak'ta Market ve Lokantada Soğutucu Sigortası", href: '/rehber/fevzi-cakmak-market-sogutucu-kacak-akim' },
     ],
   },
+  {
+    slug: 'pinarbasi-elektrik-faturasi-yukselten-kacaklar',
+    title: 'Pınarbaşı Elektrikçi 0506 254 76 78 | Elektrik Faturası Neden Birden Yükselir, Kaçak Nerede Aranır?',
+    description:
+      "Sincan Pınarbaşı'nın eski apartmanlarında fatura birden yükseldiğinde sorun genelde görünmeyen bir kaçaktır. Nerede aranır, nasıl ölçülür? Demir Elektrik: 0506 254 76 78.",
+    keyword: 'Pınarbaşı elektrikçi',
+    date: '2026-12-11',
+    readingMin: 6,
+    excerpt:
+      "Pınarbaşı'nın 80-90 model apartmanlarında kullanım değişmediği halde fatura birden artıyorsa, çoğu zaman eskimiş kablo ya da arızalı bir cihazdan kaynaklanan görünmeyen bir kaçak vardır. Nasıl bulunduğunu sahadan örneklerle anlatıyoruz.",
+    intro:
+      "Pınarbaşı'nda tren istasyonuna yakın eski apartmanlardan aldığımız çağrıların bir kısmı artık arıza değil, fatura şikayeti: \"evde kimse yokken sayaç dönüyor\", \"geçen ay faturamız neden ikiye katlandı\" gibi. Sincan tarafında otuz yılı aşan tecrübemizle söyleyebiliriz ki bu mahallenin eski tesisatında fatura yükselmesinin arkasında hemen hemen her zaman ölçülebilir, somut bir sebep var; tahmin değil ölçüm işi.",
+    sections: [
+      {
+        h: 'Fatura birden yükseldiğinde ilk bakılması gereken nedir?',
+        p: [
+          "Kısa cevap: sayaç sonrası panodaki ana akımı, evdeki büyük tüketicileri tek tek kapatarak ölçmek. Buzdolabı dışında her şeyi kapatıp saatçe sayacın ne kadar döndüğüne bakarız; hâlâ dönüyorsa, kapalı görünen bir yerde akım akıyor demektir.",
+          "Pınarbaşı'nın eski dairelerinde bu test genelde bize çok şey söylüyor. Geçen ay baktığımız bir dairede her şey kapalıyken sayaç yine dönüyordu; sebep, nemli bir duvarın içinden geçen ve zamanla yalıtımı bozulmuş bir priz hattıydı, elektrik toprağa sürekli küçük bir akım kaçırıyordu.",
+        ],
+      },
+      {
+        h: "Eski alüminyum kablo faturayı nasıl etkiler?",
+        p: [
+          "Alüminyum iletken zamanla oksitlenir ve bağlantı noktalarında direnç artar; bu direnç ısı olarak boşa harcanan bir enerjidir, yani siz o ısınma için de para ödersiniz. Pınarbaşı'nın 80'li yıllarda yapılmış apartmanlarında alüminyum kabloya hâlâ sık rastlıyoruz.",
+          "Bir hat üzerinde ısınan bir priz ya da kararmış bir anahtar kapağı gördüğümüzde, bu çoğu zaman o hattın gizlice enerji yaktığının işaretidir. Bağlantıyı sıkıp düzeltmek bazen yeter, ama alüminyum kablonun kendisi çoğunlukla değişmesi gereken parçadır.",
+        ],
+      },
+      {
+        h: "Eski buzdolabı ve su ısıtıcısı faturayı gerçekten bu kadar artırır mı?",
+        p: [
+          "Evet, özellikle kompresörü yorulmuş bir buzdolabı normalin iki üç katı enerji çekebilir; kapatmadan sadece dinleyerek anlaşılmaz ama elektrik sayacından ölçünce fark hemen görülür. Aynı şekilde termostatı bozulmuş bir elektrikli su ısıtıcısı, suyu gerektiğinden çok daha sık ve uzun ısıtarak sessizce fatura yakar.",
+          "Pınarbaşı Pazar Yeri yakınındaki bir dairede şüphelendiğimiz eski su ısıtıcısını ölçtüğümüzde termostat arızalı çıktı, sürekli devrede kalıyordu; değişimden sonra bir sonraki faturada fark açıkça görüldü.",
+        ],
+      },
+      {
+        h: "Kaçak akım rölem var, bu beni faturadaki kaçaktan da korur mu?",
+        p: [
+          "Kısmen. Kaçak akım rölesi can güvenliği için vardır ve toprağa kaçan akım belirli bir eşiği (30 mA) geçtiğinde hattı keser; ama eşiğin altında kalan küçük, sürekli bir kaçak röleyi hiç atırmadan aylarca faturayı şişirebilir. Bu yüzden röle olması, fatura kaçağının olmadığı anlamına gelmez.",
+          "Pınarbaşı'nın eski panolarında hâlâ röle bulunmayan dairelerle de karşılaşıyoruz; röle yoksa önce onu kuruyoruz, sonra faturayı etkileyen küçük kaçakları ayrı bir ölçümle arıyoruz.",
+        ],
+      },
+      {
+        h: "Pınarbaşı'da bu kontrolü yaptırmak ne kadar sürer, ne kadar karışır?",
+        p: [
+          "Standart bir kaçak taraması, panoyu ve ana hatları ölçmekle birlikte genelde bir saat içinde biter; duvar açmadan, sadece pens ampermetre ve test cihazlarıyla yapılan bir iştir. Sorun belli bir hatta ya da cihazda bulunduğunda, onarımın ne kadar süreceğini orada net söylüyoruz.",
+          "Menderes'teki dükkanımızdan Pınarbaşı'na yürüme mesafesinde olduğumuz için acil durumlarda genelde yarım saat içinde kapınızda oluyoruz; 08:00-23:00 arası her gün 0506 254 76 78'den arayabilirsiniz.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Pınarbaşı'da elektrik faturamız kullanım değişmediği halde neden arttı?", a: "Çoğu zaman görünmeyen bir kaçak ya da yorulmuş bir cihazdan kaynaklanır. Önce ana akımı büyük cihazları kapatarak ölçüyor, sonra kaynağı daraltıyoruz." },
+      { q: "Kaçak akım rölesi varsa fatura kaçağı olmaz mı?", a: "Röle can güvenliği içindir ve büyük kaçakları keser; ama eşiğin altında kalan küçük, sürekli bir kaçak röleyi atırmadan faturayı yükseltebilir." },
+      { q: "Eski alüminyum kablo gerçekten faturayı etkiler mi?", a: "Evet, oksitlenmiş bağlantı noktalarındaki direnç ısı olarak enerji harcar. Isınan priz veya kararmış anahtar kapağı gördüğümüzde bu hattı önceliklendiriyoruz." },
+      { q: "Bu kontrolü yaptırmak için duvar mı açılıyor?", a: "Hayır, kaçak taraması pens ampermetre ve test cihazlarıyla yapılır, duvar açılmaz. Sorun belli bir noktada bulunursa onarımın gerektirdiği işi orada ayrıca söylüyoruz." },
+    ],
+    related: [
+      { label: 'Pınarbaşı Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/pinarbasi-elektrikci' },
+      { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
+      { label: 'Elektrik Arıza Tespiti', href: '/hizmetler/elektrik-ariza' },
+      { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
+      { label: "29 Ekim'de Eski Dairede Topraklama Yoksa Ne Olur?", href: '/rehber/29-ekim-elektrikci-topraklama-yok' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
