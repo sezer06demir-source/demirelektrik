@@ -1959,7 +1959,7 @@ export const posts: BlogPost[] = [
       {
         h: "Pınarbaşı'da bu kontrolü yaptırmak ne kadar sürer, ne kadar karışır?",
         p: [
-          "Standart bir kaçak taraması, panoyu ve ana hatları ölçmekle birlikte genelde bir saat içinde biter; duvar açmadan, sadece pens ampermetre ve test cihazlarıyla yapılan bir iştir. Sorun belli bir hatta ya da cihazda bulunduğunda, onarımın ne kadar süreceğini orada net söylüyoruz.",
+          "Standart bir kaçak taraması, panoyu ve ana hatları ölçmekle birlikte genelde bir saat içinde biter; duvar açmadan, sadece pens ampermetre ve test cihazlarıyla yapılan bir iştir. Sorun belli bir hatta ya da cihazda bulunduğunda, tamirin ne kadar süreceğini orada net söylüyoruz.",
           "Menderes'teki dükkanımızdan Pınarbaşı'na yürüme mesafesinde olduğumuz için acil durumlarda genelde yarım saat içinde kapınızda oluyoruz; 08:00-23:00 arası her gün 0506 254 76 78'den arayabilirsiniz.",
         ],
       },
@@ -1968,7 +1968,7 @@ export const posts: BlogPost[] = [
       { q: "Pınarbaşı'da elektrik faturamız kullanım değişmediği halde neden arttı?", a: "Çoğu zaman görünmeyen bir kaçak ya da yorulmuş bir cihazdan kaynaklanır. Önce ana akımı büyük cihazları kapatarak ölçüyor, sonra kaynağı daraltıyoruz." },
       { q: "Kaçak akım rölesi varsa fatura kaçağı olmaz mı?", a: "Röle can güvenliği içindir ve büyük kaçakları keser; ama eşiğin altında kalan küçük, sürekli bir kaçak röleyi atırmadan faturayı yükseltebilir." },
       { q: "Eski alüminyum kablo gerçekten faturayı etkiler mi?", a: "Evet, oksitlenmiş bağlantı noktalarındaki direnç ısı olarak enerji harcar. Isınan priz veya kararmış anahtar kapağı gördüğümüzde bu hattı önceliklendiriyoruz." },
-      { q: "Bu kontrolü yaptırmak için duvar mı açılıyor?", a: "Hayır, kaçak taraması pens ampermetre ve test cihazlarıyla yapılır, duvar açılmaz. Sorun belli bir noktada bulunursa onarımın gerektirdiği işi orada ayrıca söylüyoruz." },
+      { q: "Bu kontrolü yaptırmak için duvar mı açılıyor?", a: "Hayır, kaçak taraması pens ampermetre ve test cihazlarıyla yapılır, duvar açılmaz. Sorun belli bir noktada bulunursa tamirin gerektirdiği işi orada ayrıca söylüyoruz." },
     ],
     related: [
       { label: 'Pınarbaşı Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/pinarbasi-elektrikci' },
