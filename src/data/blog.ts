@@ -889,8 +889,8 @@ export const posts: BlogPost[] = [
       {
         h: 'Menderes’te akşam elektrikçi bulunur mu?',
         p: [
-          'Doğrudan cevap: bulunur, ama 7/24 değil. Dükkanımız Menderes Mahallesi Alparslan Caddesi No:24’te ve haftanın her günü 08:00-23:00 arası açığız; akşam yemeği saatindeki sigorta ya da kaçak akım arızalarının büyük kısmı bu saatler içinde çözülür.',
-          '23:00’den sonra gelen bir çağrıyı da not alıp sabah ilk iş olarak dönüyoruz; ama mahallenin içinde olduğumuz için 22:30’da gelen bir arızaya bile çoğu zaman o gün ulaşabiliyoruz. "7/24 açığız" demiyoruz, çünkü gerçek olmayan bir söz vermek istemiyoruz.',
+          'Doğrudan cevap: bulunur, ama gece boyunca değil. Dükkanımız Menderes Mahallesi Alparslan Caddesi No:24’te ve haftanın her günü 08:00-23:00 arası açığız; akşam yemeği saatindeki sigorta ya da kaçak akım arızalarının büyük kısmı bu saatler içinde çözülür.',
+          '23:00’den sonra gelen bir çağrıyı da not alıp sabah ilk iş olarak dönüyoruz; ama mahallenin içinde olduğumuz için 22:30’da gelen bir arızaya bile çoğu zaman o gün ulaşabiliyoruz. "Gece gündüz açığız" demiyoruz, çünkü gerçek olmayan bir söz vermek istemiyoruz.',
         ],
       },
       {
@@ -929,7 +929,7 @@ export const posts: BlogPost[] = [
       },
       {
         q: 'Gece yarısı elektrik arızası olursa ne yapmalıyım?',
-        a: '23:00’den sonrası için 7/24 söz vermiyoruz, çağrınızı not alıp sabah ilk iş döneriz. Yanık kokusu ya da kıvılcım gibi gerçekten tehlikeli bir durum varsa gece de aramanız daha doğru olur, mahalledeki konumumuz sayesinde çoğu zaman o gece ulaşabiliyoruz.',
+        a: '23:00’den sonrası için söz vermiyoruz, çağrınızı not alıp sabah ilk iş döneriz. Yanık kokusu ya da kıvılcım gibi gerçekten tehlikeli bir durum varsa gece de aramanız daha doğru olur, mahalledeki konumumuz sayesinde çoğu zaman o gece ulaşabiliyoruz.',
       },
       {
         q: 'Kaçak akım rölesi gece sürekli atıyor, sabaha kadar bekleyebilir miyim?',
