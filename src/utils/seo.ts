@@ -67,7 +67,7 @@ export function localBusinessSchema() {
       { '@type': 'City', name: 'Ankara' },
     ],
     knowsAbout: [
-      'Elektrik arıza tespiti ve onarımı',
+      'Elektrik arıza tespiti ve tamiri',
       'Kaçak akım rölesi',
       'Sigorta panosu montajı ve yenileme',
       'Ev, villa, bina ve mağaza elektrik tesisatı',

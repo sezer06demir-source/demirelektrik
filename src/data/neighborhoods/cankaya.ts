@@ -353,7 +353,7 @@ export const cankayaNeighborhoods: Neighborhood[] = [
       intro: [
         'Yeni yapı, sorunsuz elektrik demek değil. Çukurambar\'daki rezidans ve plazalar son on beş yılda yapıldı; ancak dairelere ve iş yerlerine giren her yeni kullanıcı tesisatı kendi ihtiyacına göre değiştirmek istiyor. Çukurambar elektrikçi çağrılarının çoğu bu yüzden arızadan çok dönüşüm işleri: spot yerleşimini değiştirme, gizli LED, dekoratif sarkıt ve akıllı aydınlatma.',
         'Muhsin Yazıcıoğlu Caddesi ve çevresindeki restoran ve kafelerde ise aydınlatma doğrudan işletmenin kimliği. Masa üstü sarkıtlar, bar arkası LED, dış mekan ısıtıcı ve aydınlatma hattı, mutfak ekipmanı için üç faz besleme gibi işleri işletme kapalıyken, çoğunlukla gece 23:00\'e kadar ya da sabah erken saatte yapıyoruz.',
-        'Rezidanslarda site yönetimi ve teknik ekibiyle uyum içinde çalışmak gerekiyor; Çukurambar\'da bu koordinasyonu biz üstleniyoruz. Sincan\'dan 30–40 dakikada ulaşıyor, acil elektrikçi çağrılarını aynı gün karşılıyor, planlı işlerde keşif sonrası net fiyat verip işi tek seferde teslim ediyoruz.',
+        'Rezidanslarda site yönetimi ve görevlileriyle uyum içinde çalışmak gerekiyor; Çukurambar\'da bu koordinasyonu biz üstleniyoruz. Sincan\'dan 30–40 dakikada ulaşıyor, acil elektrikçi çağrılarını aynı gün karşılıyor, planlı işlerde keşif sonrası net fiyat verip işi tek seferde teslim ediyoruz.',
       ],
       highlightedServices: ['spot-montaji', 'led-aydinlatma', 'magaza-elektrik-tesisati', 'avize-montaji'],
       localNotes: [

@@ -31,7 +31,7 @@ export const faq: FaqItem[] = [
   },
   {
     q: 'İş makinelerine elektrik hizmeti veriyor musunuz?',
-    a: 'Evet. İş makinelerinde elektrik tesisatı, elektrik arızaları, sensör, röle, kontaktör ve çeşitli kontrol sistemleri konusunda teknik hizmet veriyoruz.',
+    a: 'Evet. İş makinelerinde elektrik tesisatı, elektrik arızaları, sensör, röle, kontaktör ve çeşitli kontrol sistemleri konusunda yerinde hizmet veriyoruz.',
   },
   {
     q: 'Avize ve spot montajı yapıyor musunuz?',

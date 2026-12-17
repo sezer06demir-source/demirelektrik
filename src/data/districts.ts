@@ -346,7 +346,7 @@ export const districts: District[] = [
         },
         {
           q: 'Kaçak akım rölesi durmadan atıyor, ne yapmalıyım?',
-          a: 'Röleyi iptal etmeyin; görevini yapıyor, bir yerde kaçak var demektir. Bizi arayın, hattı ayırarak kaçağın hangi cihazda ya da hangi prizde olduğunu ölçüp buluyor, onu onarıyoruz.',
+          a: 'Röleyi iptal etmeyin; görevini yapıyor, bir yerde kaçak var demektir. Bizi arayın, hattı ayırarak kaçağın hangi cihazda ya da hangi prizde olduğunu ölçüp buluyor, onu tamir ediyoruz.',
         },
         {
           q: 'Gelen kişi usta mı, belgeniz var mı?',

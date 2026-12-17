@@ -198,14 +198,14 @@ export const mamakNeighborhoods: Neighborhood[] = [
       subtitle: 'Mutlu Mahallesi\'nin apartman blokları için daire arızası, bina ortak alan tesisatı ve avize-spot montajında düzenli çalışan elektrikçi ekibi.',
       intro: [
         'Mutlu Mahallesi, Mamak\'ın en kalabalık konut bölgelerinden biri ve neredeyse tamamen apartmanlardan oluşuyor. Mutlu Caddesi\'nin iki yanına ve ara sokaklara yayılan bu bloklarda onlarca daire aynı sayaç panosunu, aynı kolon hattını ve aynı merdiven aydınlatmasını paylaşıyor. Bu yüzden Mutlu elektrikçi taleplerini iki ayrı başlıkta ele alıyoruz: daire içi işler ve bina yönetimini ilgilendiren ortak alan işleri.',
-        'Daire içinde en sık gelen çağrılar sigorta atması, yarım yanan odalar, sallanan ya da kıvılcım çıkaran prizler ve yeni alınan avize ile spotların montajı. Demir Elektrik olarak Mutlu\'daki dairelerde bu işleri tek ziyarette topluyor, arızanın kaynağını ölçü aletiyle bulup geçici çözüm yerine kalıcı onarım yapıyoruz.',
+        'Daire içinde en sık gelen çağrılar sigorta atması, yarım yanan odalar, sallanan ya da kıvılcım çıkaran prizler ve yeni alınan avize ile spotların montajı. Demir Elektrik olarak Mutlu\'daki dairelerde bu işleri tek ziyarette topluyor, arızanın kaynağını ölçü aletiyle bulup geçici çözüm yerine kalıcı tamir yapıyoruz.',
         'Bina tarafında ise apartman yönetimleriyle çalışıyoruz: merdiven otomatiği ve sensörlü aydınlatma, hidrofor ve asansör besleme hattı, sayaç panosundaki eskimiş şalterler. Sincan\'daki merkezimizden Mutlu\'ya yaklaşık 40 dakika mesafedeyiz; yönetimlerle bir kez tanıştıktan sonra genellikle o binanın düzenli elektrikçisi haline geliyoruz.',
       ],
       highlightedServices: ['bina-elektrik-tesisati', 'elektrik-ariza', 'avize-montaji', 'ev-elektrik-tesisati'],
       localNotes: [
         {
           title: 'Apartman yönetimleriyle düzenli çalışma',
-          text: 'Mutlu\'daki çok daireli bloklarda merdiven aydınlatması, hidrofor ve asansör hatları, sayaç panosu şalterleri ve ortak alan topraklaması için yönetimlere periyodik bakım ve arıza hizmeti veriyoruz.',
+          text: 'Mutlu\'daki çok daireli bloklarda merdiven aydınlatması, hidrofor ve asansör hatları, sayaç panosu şalterleri ve ortak alan topraklaması için yönetimlere düzenli bakım ve arıza hizmeti veriyoruz.',
         },
         {
           title: 'Daire içi avize, spot ve priz işleri',
@@ -338,7 +338,7 @@ export const mamakNeighborhoods: Neighborhood[] = [
       h1: 'Şahintepe Elektrikçi',
       subtitle: 'Şahintepe\'nin yamaçlarındaki eski evlerden yeni dönüşüm sitelerine kadar ev elektrik tesisatı, spot ve avize montajı.',
       intro: [
-        'Şahintepe, adının hakkını veren bir yamaç mahallesi; sokaklar dik, evler kademeli ve son yıllarda tepenin büyük kısmı kentsel dönüşümle yeni sitelere dönüşüyor. Bu dönüşüm Şahintepe elektrikçi hizmetini de ikiye bölüyor: yeni teslim edilen site dairelerinde taşınma öncesi düzenlemeler, dönüşüm sırasını bekleyen eski evlerde ise günü kurtaran ama güvenli onarımlar.',
+        'Şahintepe, adının hakkını veren bir yamaç mahallesi; sokaklar dik, evler kademeli ve son yıllarda tepenin büyük kısmı kentsel dönüşümle yeni sitelere dönüşüyor. Bu dönüşüm Şahintepe elektrikçi hizmetini de ikiye bölüyor: yeni teslim edilen site dairelerinde taşınma öncesi düzenlemeler, dönüşüm sırasını bekleyen eski evlerde ise günü kurtaran ama güvenli tamirler.',
         'Yeni sitelere taşınanlar için Demir Elektrik olarak Şahintepe\'de en çok spot ve avize montajı, LED şerit uygulaması, ankastre mutfak ve klima hattı ile ek priz işleri yapıyoruz. Bu dairelerde tesisat yeni olduğu için işler hızlı ilerliyor; genellikle taşınma günü gelmeden tek ziyarette bitiriyoruz.',
         'Yıkım bekleyen eski Şahintepe evlerinde ise mantıklı olan, büyük yatırım yapmadan riski ortadan kaldırmak: kaçak akım rölesi, topraklama ve yanık prizlerin değişimi. Sincan\'dan Şahintepe\'ye 40-45 dakikada geliyor, yamaç sokaklarına uygun araçla ve malzemeyi önceden hazırlayarak çıkıyoruz.',
       ],
@@ -350,7 +350,7 @@ export const mamakNeighborhoods: Neighborhood[] = [
         },
         {
           title: 'Yıkım bekleyen evlerde asgari güvenlik',
-          text: 'Şahintepe\'de dönüşüm sırası gelmemiş eski evlerde pahalı yenileme yerine kaçak akım rölesi, topraklama ve tehlikeli hatların onarımıyla güvenli bir geçiş dönemi sağlıyoruz.',
+          text: 'Şahintepe\'de dönüşüm sırası gelmemiş eski evlerde pahalı yenileme yerine kaçak akım rölesi, topraklama ve tehlikeli hatların tamiriyle güvenli bir geçiş dönemi sağlıyoruz.',
         },
         {
           title: 'Yamaç evlerinde dış mekan ve merdiven aydınlatması',

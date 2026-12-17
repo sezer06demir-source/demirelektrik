@@ -23,7 +23,7 @@ Ankara geneli: Yenimahalle, Batıkent, Çankaya, Keçiören, Mamak, Altındağ, 
 
 ## Hizmetler
 
-- [Elektrik arıza servisi](https://www.demirelektrikankara.com.tr/hizmetler/elektrik-ariza): sigorta atması, kaçak akım rölesinin atması, elektrik kesilmesi, priz ısınması gibi arızaların tespiti ve onarımı
+- [Elektrik arıza servisi](https://www.demirelektrikankara.com.tr/hizmetler/elektrik-ariza): sigorta atması, kaçak akım rölesinin atması, elektrik kesilmesi, priz ısınması gibi arızaların tespiti ve tamiri
 - [Elektrik tesisatı](https://www.demirelektrikankara.com.tr/hizmetler/elektrik-tesisati)
 - [Ev elektrik tesisatı](https://www.demirelektrikankara.com.tr/hizmetler/ev-elektrik-tesisati)
 - [Villa elektrik tesisatı](https://www.demirelektrikankara.com.tr/hizmetler/villa-elektrik-tesisati)

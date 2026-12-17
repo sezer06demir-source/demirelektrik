@@ -189,7 +189,7 @@ export const sincanNeighborhoods: Neighborhood[] = [
         },
         {
           title: 'Toplu konut daireleri',
-          text: 'Fatih\'teki toplu konut bloklarında klima hattı, ankastre için güçlendirilmiş mutfak hattı, ek priz grubu ve spot aydınlatma dönüşümü işlerini sitenin teknik kurallarına uygun şekilde yapıyoruz.',
+          text: 'Fatih\'teki toplu konut bloklarında klima hattı, ankastre için güçlendirilmiş mutfak hattı, ek priz grubu ve spot aydınlatma dönüşümü işlerini sitenin kurallarına uygun şekilde yapıyoruz.',
         },
       ],
       landmarks: [
@@ -229,7 +229,7 @@ export const sincanNeighborhoods: Neighborhood[] = [
       subtitle: 'Yeni taşındığınız 29 Ekim\'deki dairenizde priz, aydınlatma ve klima hattını tek ziyarette tamamlayan elektrikçi.',
       intro: [
         'Yeni bir daireye taşınmak, kutuları açmakla bitmiyor: çamaşır makinesi için priz yanlış yerde, salona avize takılacak, klima montajı için hat lazım, mutfağa ankastre gelecek. 29 Ekim Mahallesi Sincan\'ın en hızlı büyüyen tarafı; TOKİ blokları ve genç siteler her ay yeni komşular kazanıyor, dolayısıyla bu listeyle bizi arayan sayısı da artıyor.',
-        '29 Ekim\'de elektrikçi olarak yeni taşınanların işlerini tek ziyarette toparlamayı ilke edindik. Ek priz, anahtar değişimi, klima ve ankastre hattı, spot ve avize montajını aynı randevuda bitiriyoruz; sitenin teknik şartlarına ve dairenin projesine uygun çalışıyoruz.',
+        '29 Ekim\'de elektrikçi olarak yeni taşınanların işlerini tek ziyarette toparlamayı ilke edindik. Ek priz, anahtar değişimi, klima ve ankastre hattı, spot ve avize montajını aynı randevuda bitiriyoruz; sitenin şartlarına ve dairenin projesine uygun çalışıyoruz.',
         'Sincan merkezindeki dükkanımızdan 29 Ekim\'e 10-15 dakikada geliyoruz. Yeni binalarda sık görülen sigorta atması ve kaçak akım rölesi sorunlarında da 29 Ekim elektrikçi olarak aynı gün müdahale ediyoruz.',
       ],
       highlightedServices: ['ev-elektrik-tesisati', 'spot-montaji', 'avize-montaji', 'elektrik-ariza'],

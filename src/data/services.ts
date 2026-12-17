@@ -39,7 +39,7 @@ export const services: Service[] = [
     icon: 'zap',
     category: 'ariza',
     excerpt:
-      'Sigorta atması, elektrik kesintisi, kaçak ve priz arızaları için Ankara genelinde hızlı arıza tespiti ve onarım.',
+      'Sigorta atması, elektrik kesintisi, kaçak ve priz arızaları için Ankara genelinde hızlı arıza tespiti ve tamir.',
     description: [
       'Evinizde ya da iş yerinizde elektrik aniden kesildiğinde, sigorta sürekli attığında ya da bir priz çalışmadığında sorunun kaynağını tahmin etmek zordur. Demir Elektrik olarak Ankara genelinde elektrik arızalarının tespiti ve giderilmesi konusunda 30 yılı aşkın tecrübeyle hizmet veriyoruz.',
       'Arızaya müdahale ederken önce sorunun kaynağını ölçüm cihazlarıyla tespit ediyor, ardından tesisatınızın güvenliğini tehlikeye atmadan kalıcı çözümü uyguluyoruz. Geçici çözümler yerine arızanın tekrar etmemesini hedefliyoruz.',
@@ -66,7 +66,7 @@ export const services: Service[] = [
     process: [
       { title: 'Arayın', text: 'Telefon veya WhatsApp üzerinden arızayı kısaca anlatın. Konumunuzu ve aciliyeti öğreniyoruz.' },
       { title: 'Tespit', text: 'Yerinde ölçüm ve kontrol ile arızanın gerçek kaynağını belirliyoruz.' },
-      { title: 'Onarım', text: 'Arızalı parça ya da hattı güvenli şekilde onarıyor veya yeniliyoruz.' },
+      { title: 'Tamir', text: 'Arızalı parça ya da hattı güvenli şekilde tamir ediyor veya yeniliyoruz.' },
       { title: 'Test', text: 'Tesisatı yük altında test edip sorunun tekrar etmeyeceğinden emin oluyoruz.' },
     ],
     faq: [
@@ -210,7 +210,7 @@ export const services: Service[] = [
       'Pano sistemleri',
       'LED sistemleri',
       'Otomasyon ve akıllı ev altyapısı',
-      'Garaj, havuz ve teknik hacim elektriği',
+      'Garaj, havuz ve makine dairesi elektriği',
     ],
     problems: [
       'Yeni villa inşaatında projeye uygun tesisat gerekiyor',
@@ -334,7 +334,7 @@ export const services: Service[] = [
       },
       {
         q: 'AVM içindeki mağazalarda da çalışıyor musunuz?',
-        a: 'Evet. AVM yönetimlerinin teknik şartnamelerine uygun çalışıyor ve gerekli koordinasyonu sağlıyoruz.',
+        a: 'Evet. AVM yönetimlerinin şartnamelerine uygun çalışıyor ve gerekli koordinasyonu sağlıyoruz.',
       },
     ],
     seoTitle: 'Ankara Mağaza Elektrik Tesisatı | Spot, LED ve Dekoratif Aydınlatma',
@@ -374,7 +374,7 @@ export const services: Service[] = [
       'Tesis elektrik altyapısı düzensiz, arıza kaynağı bulunamıyor',
     ],
     process: [
-      { title: 'Teknik Görüşme', text: 'Tesis sorumlusuyla ihtiyacı, makine güçlerini ve yerleşimi konuşuyoruz.' },
+      { title: 'Keşif Görüşmesi', text: 'Tesis sorumlusuyla ihtiyacı, makine güçlerini ve yerleşimi konuşuyoruz.' },
       { title: 'Keşif ve Planlama', text: 'Yük hesabı, pano düzeni ve kablo güzergahını planlıyoruz.' },
       { title: 'Uygulama', text: 'Üretimi mümkün olduğunca aksatmadan tesisat ve pano işlerini uyguluyoruz.' },
       { title: 'Devreye Alma', text: 'Sistemi yük altında test edip devreye alıyoruz.' },
@@ -454,10 +454,10 @@ export const services: Service[] = [
     icon: 'tractor',
     category: 'endustriyel',
     excerpt:
-      'İş makinelerinde elektrik arızası, tesisat, sensör, röle, kontaktör ve kontrol sistemleri için teknik hizmet.',
+      'İş makinelerinde elektrik arızası, tesisat, sensör, röle, kontaktör ve kontrol sistemleri için yerinde hizmet.',
     description: [
-      'İş makineleri zorlu şartlarda çalışır; titreşim, toz, nem ve sıcaklık elektrik tesisatını ve sensörleri zamanla yıpratır. Demir Elektrik olarak Ankara genelinde iş makineleri, şantiye ekipmanları ve sabit endüstriyel makinelerin elektrik tesisatı, arızaları ve kontrol sistemleri konusunda teknik hizmet veriyoruz.',
-      'Makinenin durması şantiyede ya da tesiste doğrudan zaman ve para kaybıdır. Arızayı ölçüm cihazlarıyla sistematik olarak tespit ediyor, dayanıklı malzemeyle kalıcı onarım yapıyoruz.',
+      'İş makineleri zorlu şartlarda çalışır; titreşim, toz, nem ve sıcaklık elektrik tesisatını ve sensörleri zamanla yıpratır. Demir Elektrik olarak Ankara genelinde iş makineleri, şantiye ekipmanları ve sabit endüstriyel makinelerin elektrik tesisatı, arızaları ve kontrol sistemleri konusunda yerinde hizmet veriyoruz.',
+      'Makinenin durması şantiyede ya da tesiste doğrudan zaman ve para kaybıdır. Arızayı ölçüm cihazlarıyla sistematik olarak tespit ediyor, dayanıklı malzemeyle kalıcı tamir yapıyoruz.',
     ],
     scope: [
       'İş makinesi elektrik arızaları',
@@ -479,13 +479,13 @@ export const services: Service[] = [
     process: [
       { title: 'Bilgi Alma', text: 'Makinenin tipini, arızanın belirtilerini ve konumu öğreniyoruz.' },
       { title: 'Yerinde Tespit', text: 'Şantiye ya da tesiste ölçüm yaparak arızanın kaynağını buluyoruz.' },
-      { title: 'Onarım', text: 'Arızalı bileşeni onarıyor veya dayanıklı muadiliyle değiştiriyoruz.' },
+      { title: 'Tamir', text: 'Arızalı bileşeni tamir ediyor veya dayanıklı muadiliyle değiştiriyoruz.' },
       { title: 'Test', text: 'Makineyi çalışma koşullarında test ederek teslim ediyoruz.' },
     ],
     faq: [
       {
         q: 'Şantiyeye gelip yerinde müdahale ediyor musunuz?',
-        a: 'Evet. Ankara genelindeki şantiye, tesis ve depolara giderek makinenin bulunduğu yerde arıza tespiti ve onarım yapıyoruz.',
+        a: 'Evet. Ankara genelindeki şantiye, tesis ve depolara giderek makinenin bulunduğu yerde arıza tespiti ve tamir yapıyoruz.',
       },
       {
         q: 'Hangi tür makinelerle çalışıyorsunuz?',
@@ -494,7 +494,7 @@ export const services: Service[] = [
     ],
     seoTitle: 'Ankara İş Makinesi Elektrik ve Otomasyon | Arıza, Sensör, Kontrol',
     seoDescription:
-      'Ankara genelinde iş makineleri elektrik arızası, tesisat, sensör, röle, kontaktör ve kontrol sistemleri için yerinde teknik hizmet. Demir Elektrik: 0506 254 76 78.',
+      'Ankara genelinde iş makineleri elektrik arızası, tesisat, sensör, röle, kontaktör ve kontrol sistemleri için yerinde hizmet. Demir Elektrik: 0506 254 76 78.',
     featured: true,
     order: 9,
   },

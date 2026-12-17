@@ -100,7 +100,7 @@ export const localServices: LocalService[] = [
       { title: 'Ağır avize montajı', text: 'Kristal ve büyük avizelerde dübel ve askı ağırlığa uygun seçilir. Eski avizeyi söküp yenisini bağlıyoruz.' },
       { title: 'Asma tavan spot', text: 'Spot yerlerini eşit aralıkla planlıyor, her grubu ayrı anahtara bağlayabiliyoruz.' },
       { title: 'Şerit Led ve gizli ışık', text: 'TV ünitesi, mutfak tezgah altı, merdiven ve asma tavan içi için doğru güçte adaptör ve alüminyum profil kullanıyoruz.' },
-      { title: 'Titreyen ya da yanmayan Led', text: 'Sürücüyü, bağlantıyı ve anahtarı ölçüp arızayı buluyor, onarılabiliyorsa onarıyoruz.' },
+      { title: 'Titreyen ya da yanmayan Led', text: 'Sürücüyü, bağlantıyı ve anahtarı ölçüp arızayı buluyor, tamir edilebiliyorsa tamir ediyoruz.' },
     ],
     local: { title: 'Sincan\'ın yeni ve eski evleri', text: 'Törekent ve Mevlana\'daki yeni dairelerde spot ve Led, Sincan merkezin eski evlerinde avize değişimi ve tavana yeni hat çekme en sık yaptığımız iş.' },
     faq: [
@@ -124,7 +124,7 @@ export const localServices: LocalService[] = [
     subtitle: 'Sincan elektrik tamircisi: elektrik gitti, bir oda yanmıyor, priz çalışmıyor; arızayı ölçerek bulan belgeli usta.',
     intro: [
       'Sincan\'da elektrik arızasında ilk sorduğumuz şey şu: komşularınızda elektrik var mı? Bütün sokakta yoksa sorun şebekededir ve 186\'yı aramanız gerekir. Yalnızca sizde yoksa, bir oda ya da bir hat çalışmıyorsa sorun bina ya da daire içindedir; o zaman bizi arayın.',
-      'Arızayı tahminle değil, ölçü aletiyle buluyoruz. Panodan başlayıp hattı daraltıyor, kopan ek yerini, yanmış prizi ya da arızalı cihazı size gösteriyoruz. Ne yapılacağını ve ücretini işe başlamadan söylüyor, onayınızla onarıyoruz.',
+      'Arızayı tahminle değil, ölçü aletiyle buluyoruz. Panodan başlayıp hattı daraltıyor, kopan ek yerini, yanmış prizi ya da arızalı cihazı size gösteriyoruz. Ne yapılacağını ve ücretini işe başlamadan söylüyor, onayınızla tamir ediyoruz.',
     ],
     causes: [
       { title: 'Bir oda ya da hat yanmıyor', text: 'Çoğu zaman buat içinde gevşeyen ya da yanan bir ek yeridir. Hattı ölçüp yerini buluyoruz.' },
@@ -135,11 +135,11 @@ export const localServices: LocalService[] = [
     local: { title: 'Sincan\'ın her mahallesi', text: 'Sincan merkez, Törekent, Plevne, Fatih, Mevlana, Pınarbaşı ve Ahi Evran\'a Yenikent\'teki dükkanımızdan gidiyoruz; araçta sigorta, priz, kablo ve armatür hep yanımızda.' },
     faq: [
       { q: 'Bütün mahallede elektrik yok, sizi mi aramalıyım?', a: 'Hayır, önce 186 elektrik arıza hattını arayın; şebeke kesintisini dağıtım şirketi giderir. Yalnızca sizde yoksa bize ulaşın.' },
-      { q: 'Arıza tespiti ücretli mi?', a: 'Gelip arızayı bulduğumuzda ne yapılacağını ve toplam ücreti söylüyoruz; onarımı onaylarsanız tespit için ayrıca ücret almıyoruz.' },
+      { q: 'Arıza tespiti ücretli mi?', a: 'Gelip arızayı bulduğumuzda ne yapılacağını ve toplam ücreti söylüyoruz; tamiri onaylarsanız tespit için ayrıca ücret almıyoruz.' },
       { q: 'Gece de geliyor musunuz?', a: 'Her gün 08:00 ile 23:00 arası çalışıyoruz. Bu saatler içinde Sincan\'ın her yerine geliyoruz.' },
     ],
     seoTitle: 'Sincan Elektrik Tamircisi – Arıza ve Tamir, Aynı Gün | Demir Elektrik',
-    seoDescription: 'Sincan elektrik tamircisi: elektrik gitti, oda yanmıyor, priz çalışmıyor, yanık kokusu. Ölçerek bulup onarıyoruz. Her gün 08:00–23:00 ☎ 0506 254 76 78',
+    seoDescription: 'Sincan elektrik tamircisi: elektrik gitti, oda yanmıyor, priz çalışmıyor, yanık kokusu. Ölçerek bulup tamir ediyoruz. Her gün 08:00–23:00 ☎ 0506 254 76 78',
     seoTags: ['Sincan Elektrik Arıza', 'Sincan Elektrik Tamiri', 'Sincan Elektrik Tamircisi', 'Sincan Elektrik Gitti', 'Sincan Priz Tamiri', 'Sincan Arıza Tespiti'],
   },
   {
@@ -241,7 +241,7 @@ export const localServices: LocalService[] = [
     serviceLabel: 'Elektrik Tamircisi',
     relatedServices: ['elektrik-ariza', 'ev-elektrik-tesisati'],
     h1: 'Yenikent Elektrik Tamircisi – Arıza ve Tamir',
-    subtitle: 'Yenikent elektrik tamircisi: dükkanımız Menderes\'te; arızayı ölçerek bulup aynı gün onarıyoruz.',
+    subtitle: 'Yenikent elektrik tamircisi: dükkanımız Menderes\'te; arızayı ölçerek bulup aynı gün tamir ediyoruz.',
     intro: [
       'Yenikent\'te elektrik arızası olduğunda en yakın elektrikçi biziz: dükkanımız Menderes Mahallesi Alparslan Caddesi No:24\'te. Bir oda yanmıyorsa, priz çalışmıyorsa ya da sigorta kaldırmıyorsa arayın; çoğu zaman yarım saat içinde geliyoruz.',
       'Önce bütün sokakta mı, yoksa yalnızca sizde mi elektrik olmadığını soruyoruz. Sokakta yoksa 186\'yı aramanız gerekir; sizdeyse arızayı panodan başlayarak ölçüp buluyoruz. Ne bulduğumuzu gösteriyor, ücreti işe başlamadan söylüyoruz.',
@@ -249,7 +249,7 @@ export const localServices: LocalService[] = [
     causes: [
       { title: 'Bir hat çalışmıyor', text: 'Buat içindeki ek yeri gevşemiş ya da yanmış olabilir; yerini bulup yeniden bağlıyoruz.' },
       { title: 'Priz kararmış ya da ısınıyor', text: 'Prizi ve arkasındaki kabloyu yeniliyoruz; ısınan priz yangın riskidir.' },
-      { title: 'Dükkanda elektrik kesiliyor', text: 'Yük fazlası ya da yıpranmış pano olabilir; işinizi aksatmayacak saatte onarıyoruz.' },
+      { title: 'Dükkanda elektrik kesiliyor', text: 'Yük fazlası ya da yıpranmış pano olabilir; işinizi aksatmayacak saatte tamir ediyoruz.' },
       { title: 'Işıklar titriyor', text: 'Gevşek bağlantı ya da nötr sorunu olabilir; ölçüp kaynağını buluyoruz.' },
     ],
     local: { title: 'Yenikent\'in tamamı', text: 'Menderes, 29 Ekim, Fevzi Çakmak, Mustafa Kemal, İlksan ve Ortapınar\'a dükkandan çıkıp hemen geliyoruz.' },
@@ -259,7 +259,7 @@ export const localServices: LocalService[] = [
       { q: 'Ücreti ne zaman söylüyorsunuz?', a: 'Arızayı bulduktan sonra, işe başlamadan söylüyoruz; onayınız olmadan başlamıyoruz.' },
     ],
     seoTitle: 'Yenikent Elektrik Tamircisi – En Yakın Usta | Demir Elektrik',
-    seoDescription: 'Yenikent elektrik tamircisi: dükkanımız Menderes\'te, çoğu zaman yarım saatte geliyoruz. Arızayı ölçerek bulup onarıyoruz ☎ 0506 254 76 78',
+    seoDescription: 'Yenikent elektrik tamircisi: dükkanımız Menderes\'te, çoğu zaman yarım saatte geliyoruz. Arızayı ölçerek bulup tamir ediyoruz ☎ 0506 254 76 78',
     seoTags: ['Yenikent Elektrik Arıza', 'Yenikent Elektrik Tamiri', 'Yenikent Elektrik Tamircisi', 'Yenikent En Yakın Elektrikçi', 'Yenikent Priz Tamiri', 'Menderes Elektrik Arıza'],
   },
   {
@@ -284,7 +284,7 @@ export const localServices: LocalService[] = [
     ],
     local: { title: 'Elvankent, Bağlıca, Ahimesut, Şeyh Şamil', text: 'Sitelerde daire içi kaçak, müstakil evlerde dış hat kaçağı, eski binalarda rölesiz pano: Etimesgut\'ta üçüne de sık bakıyoruz.' },
     faq: [
-      { q: 'Bahçeli evde yağmurdan sonra röle atıyor, neden?', a: 'Dış hatlardan birine su ulaşıyordur. Bahçe hatlarını tek tek ayırıp kaçağı buluyor, dış mekana uygun malzemeyle onarıyoruz.' },
+      { q: 'Bahçeli evde yağmurdan sonra röle atıyor, neden?', a: 'Dış hatlardan birine su ulaşıyordur. Bahçe hatlarını tek tek ayırıp kaçağı buluyor, dış mekana uygun malzemeyle tamir ediyoruz.' },
       { q: 'Etimesgut\'a aynı gün geliyor musunuz?', a: 'Evet. Yenikent\'teki dükkanımız Etimesgut\'a komşu; Elvankent ve Eryaman tarafına çoğu zaman aynı gün yetişiyoruz.' },
       { q: 'Röle bozuk mu, nasıl anlarım?', a: 'Hiçbir şey takılı değilken bile atıyorsa ya da test tuşuna basınca atmıyorsa röle arızalı olabilir; ölçüp kontrol ediyoruz.' },
     ],
@@ -375,7 +375,7 @@ export const localServices: LocalService[] = [
     local: { title: 'Etimesgut\'un her tarafı', text: 'Elvankent, Eryaman, Bağlıca, Göksu, Alsancak, Atakent, Piyade, Şeker ve Devlet mahallelerine Yenikent\'teki dükkanımızdan gidiyoruz.' },
     faq: [
       { q: 'Etimesgut\'a aynı gün geliyor musunuz?', a: 'Evet. Elimizdeki işe bakıp kaçta orada olacağımızı açıkça söylüyoruz.' },
-      { q: 'Arıza tespiti için ücret alıyor musunuz?', a: 'Arızayı bulup toplam ücreti söylüyoruz; onarımı onaylarsanız tespit için ayrıca ücret almıyoruz.' },
+      { q: 'Arıza tespiti için ücret alıyor musunuz?', a: 'Arızayı bulup toplam ücreti söylüyoruz; tamiri onaylarsanız tespit için ayrıca ücret almıyoruz.' },
       { q: 'Dükkanımda elektriği kesmeden çalışabilir misiniz?', a: 'İşi açılıştan önce ya da kapanıştan sonra planlıyoruz; kesinti kısa sürer.' },
     ],
     seoTitle: 'Etimesgut Elektrik Tamircisi – Arıza ve Tamir | Demir Elektrik',
@@ -460,7 +460,7 @@ export const localServices: LocalService[] = [
       { title: 'Taşınma sonrası avize', text: 'Eski avizeyi söküp yenisini bağlıyor, gerekirse tavanda yeni nokta açıyoruz.' },
       { title: 'Asma tavan spot', text: 'Spot yerlerini eşit aralıkla planlayıp gruplara bölüyoruz.' },
       { title: 'Şerit Led ve gizli ışık', text: 'TV ünitesi, mutfak ve asma tavan içi; profil ve doğru adaptörle.' },
-      { title: 'Avize ya da Led arızası', text: 'Yanmayan, titreyen avize ve Led\'de sürücü ve bağlantıyı ölçüp onarıyoruz.' },
+      { title: 'Avize ya da Led arızası', text: 'Yanmayan, titreyen avize ve Led\'de sürücü ve bağlantıyı ölçüp tamir ediyoruz.' },
     ],
     local: { title: 'Eryaman etapları ve yeni siteler', text: 'Eski etaplarda avize ve tavan hattı, yeni sitelerde spot ve Led ağırlıklı çalışıyoruz.' },
     faq: [
@@ -496,7 +496,7 @@ export const localServices: LocalService[] = [
     faq: [
       { q: 'Eryaman\'a aynı gün geliyor musunuz?', a: 'Evet. Yenikent\'teki dükkanımızdan Eryaman\'a her gün gidiyoruz; kaçta orada olacağımızı açıkça söylüyoruz.' },
       { q: 'Bütün blokta elektrik yok, sizi mi aramalıyım?', a: 'Önce komşulara ve site yönetimine sorun; sokakta da yoksa 186\'yı arayın. Yalnızca bina içindeyse biz bakıyoruz.' },
-      { q: 'Ücreti ne zaman söylüyorsunuz?', a: 'Arızayı bulduktan sonra, onarıma başlamadan söylüyoruz.' },
+      { q: 'Ücreti ne zaman söylüyorsunuz?', a: 'Arızayı bulduktan sonra, tamire başlamadan söylüyoruz.' },
     ],
     seoTitle: 'Eryaman Elektrik Tamircisi – Arıza ve Tamir | Demir Elektrik',
     seoDescription: 'Eryaman elektrik tamircisi: elektrik gitti, priz ısınıyor, ışıklar titriyor. Etaplara aynı gün belgeli usta, fiyat işe başlamadan ☎ 0506 092 58 16',

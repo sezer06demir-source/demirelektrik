@@ -95,7 +95,7 @@ export const posts: BlogPost[] = [
       },
     ],
     related: [
-      { label: 'Elektrik Arıza Tespiti ve Onarımı', href: '/hizmetler/elektrik-ariza' },
+      { label: 'Elektrik Arıza Tespiti ve Tamiri', href: '/hizmetler/elektrik-ariza' },
       { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
       { label: 'Elektrik Pano Montajı', href: '/hizmetler/elektrik-pano-montaji' },
       { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
@@ -181,7 +181,7 @@ export const posts: BlogPost[] = [
     ],
     related: [
       { label: 'Elektrik Pano Montajı', href: '/hizmetler/elektrik-pano-montaji' },
-      { label: 'Elektrik Arıza Tespiti ve Onarımı', href: '/hizmetler/elektrik-ariza' },
+      { label: 'Elektrik Arıza Tespiti ve Tamiri', href: '/hizmetler/elektrik-ariza' },
       { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
       { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
     ],
@@ -255,7 +255,7 @@ export const posts: BlogPost[] = [
     ],
     related: [
       { label: 'Yenikent Elektrik Ustası', href: '/hizmet-bolgeleri/yenikent-elektrikci' },
-      { label: 'Elektrik Arıza Tespiti ve Onarımı', href: '/hizmetler/elektrik-ariza' },
+      { label: 'Elektrik Arıza Tespiti ve Tamiri', href: '/hizmetler/elektrik-ariza' },
       { label: 'LED ve Dış Mekân Aydınlatma', href: '/hizmetler/led-aydinlatma' },
       { label: 'Sigorta Panosu Ne Zaman Yenilenir?', href: '/rehber/sigorta-panosu-yenileme-sincan' },
     ],
@@ -330,7 +330,7 @@ export const posts: BlogPost[] = [
     related: [
       { label: '29 Ekim Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/29-ekim-elektrikci' },
       { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
-      { label: 'Elektrik Arıza Tespiti ve Onarımı', href: '/hizmetler/elektrik-ariza' },
+      { label: 'Elektrik Arıza Tespiti ve Tamiri', href: '/hizmetler/elektrik-ariza' },
       { label: 'Priz Neden Isınır?', href: '/rehber/priz-neden-isinir-sincan' },
     ],
   },
@@ -855,7 +855,7 @@ export const posts: BlogPost[] = [
       },
       {
         q: 'Kaçak akım rölesi kışın neden sürekli atıyor?',
-        a: 'Çoğu zaman nemden kaynaklanan bir kaçaktır; bahçe, banyo ya da dış cepheye yakın bir hatta su veya yoğuşma sızmış olabilir. Hat hat ölçüp kaçağın hangi bölümde olduğunu bulup o noktayı onarıyoruz.',
+        a: 'Çoğu zaman nemden kaynaklanan bir kaçaktır; bahçe, banyo ya da dış cepheye yakın bir hatta su veya yoğuşma sızmış olabilir. Hat hat ölçüp kaçağın hangi bölümde olduğunu bulup o noktayı tamir ediyoruz.',
         },
       {
         q: 'Elektrikli ısıtıcıyı takınca sigorta atıyor, bu tehlikeli mi?',
@@ -904,7 +904,7 @@ export const posts: BlogPost[] = [
         h: 'Kaçak akım rölesi gece devreye girerse ne yapmalı?',
         p: [
           'Doğrudan cevap: röle gece aniden atıp evin tamamını karanlıkta bırakıyorsa, önce büyük cihazları (çamaşır makinesi, bulaşık makinesi, su ısıtıcısı) prizden çekip rölesiz kaldırmayı deneyin; kalkıyor ve tekrar atmıyorsa sabah ararsınız, tekrar atıyorsa o gece aramanız daha doğru olur.',
-          'Menderes’teki eski apartmanlarda nemli bir banyo hattı ya da dışarıya yakın bir priz, gece nem artınca kaçak vermeye başlayabilir. Biz geldiğimizde hat hat ölçüp kaçağın hangi bölümde olduğunu buluyor, o noktayı onarıyoruz; rölenin kendisini değiştirmek çoğu zaman gerçek sebebi gizler.',
+          'Menderes’teki eski apartmanlarda nemli bir banyo hattı ya da dışarıya yakın bir priz, gece nem artınca kaçak vermeye başlayabilir. Biz geldiğimizde hat hat ölçüp kaçağın hangi bölümde olduğunu buluyor, o noktayı tamir ediyoruz; rölenin kendisini değiştirmek çoğu zaman gerçek sebebi gizler.',
         ],
       },
       {
@@ -1175,7 +1175,7 @@ export const posts: BlogPost[] = [
     ],
     related: [
       { label: 'Fevzi Çakmak Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/fevzi-cakmak-elektrikci' },
-      { label: 'Elektrik Arıza Tespiti ve Onarımı', href: '/hizmetler/elektrik-ariza' },
+      { label: 'Elektrik Arıza Tespiti ve Tamiri', href: '/hizmetler/elektrik-ariza' },
       { label: 'Mağaza Elektrik Tesisatı', href: '/hizmetler/magaza-elektrik-tesisati' },
       { label: 'Fevzi Çakmak’ta Vitrin ve Apartmanda LED Aydınlatma', href: '/rehber/led-aydinlatma-vitrin-fevzi-cakmak' },
     ],
@@ -1357,7 +1357,7 @@ export const posts: BlogPost[] = [
         h: 'Önce komşunuza bakın',
         p: [
           'Kısa cevap: aynı kattaki ya da aynı bloktaki komşuların elektriği de yoksa sorun sizde değildir; site yönetimini ya da güvenliği arayın. Sadece sizin dairenizde yoksa sorun büyük ihtimalle sayaçtan sonraki taraftadır.',
-          'Eryaman’daki yüksek bloklarda bir kat ya da yarım blok karanlıkta kalabiliyor. Bu kolon hattında ya da kat panosundaki bir sigortada olur ve sitenin teknik ekibinin işidir. Böyle bir durumda ben gelsem de o panoyu yönetimin onayı olmadan açmam; açmamam da gerekir.',
+          'Eryaman’daki yüksek bloklarda bir kat ya da yarım blok karanlıkta kalabiliyor. Bu kolon hattında ya da kat panosundaki bir sigortada olur ve site yönetiminin işidir. Böyle bir durumda ben gelsem de o panoyu yönetimin onayı olmadan açmam; açmamam da gerekir.',
         ],
       },
       {
@@ -1834,7 +1834,7 @@ export const posts: BlogPost[] = [
       {
         h: "Törekent'e geldiğimizde nasıl çalışıyoruz?",
         p: [
-          "Önce panoyu ve röleyi kontrol ediyor, sonra hattı bölerek kaçağın kaynağını ölçüyoruz. Sebep bir cihazsa söylüyoruz, bir hatsa onu onarıyoruz; blok yönetiminin bilgisi gereken ortak alan işlerinde yöneticiyle birlikte ilerliyoruz. Sincan Yenikent'teki dükkanımızdan Törekent'e kısa sürede ulaşıyoruz, 08:00-23:00 arası her gün 0506 254 76 78'den arayabilirsiniz.",
+          "Önce panoyu ve röleyi kontrol ediyor, sonra hattı bölerek kaçağın kaynağını ölçüyoruz. Sebep bir cihazsa söylüyoruz, bir hatsa onu tamir ediyoruz; blok yönetiminin bilgisi gereken ortak alan işlerinde yöneticiyle birlikte ilerliyoruz. Sincan Yenikent'teki dükkanımızdan Törekent'e kısa sürede ulaşıyoruz, 08:00-23:00 arası her gün 0506 254 76 78'den arayabilirsiniz.",
           'Yerinde ölçüm yapmadan telefonda kesin sebep söylemiyoruz; çünkü aynı belirtinin arkasında tamamen farklı sebepler olabiliyor. Gelince ölçüp net fiyatı söylüyor, onayınızla işe başlıyoruz.',
         ],
       },

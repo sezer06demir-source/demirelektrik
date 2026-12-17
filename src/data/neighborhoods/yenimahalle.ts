@@ -25,7 +25,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
         },
         {
           title: 'Kiralık daire devir teslimi',
-          text: 'Demetevler\'de kiracı değişimlerinde prizlerin, anahtarların ve aydınlatma hatlarının kontrolü, çalışmayan hatların onarımı ve eksik topraklamanın tamamlanması için sık sık çağrılıyoruz.',
+          text: 'Demetevler\'de kiracı değişimlerinde prizlerin, anahtarların ve aydınlatma hatlarının kontrolü, çalışmayan hatların tamiri ve eksik topraklamanın tamamlanması için sık sık çağrılıyoruz.',
         },
       ],
       landmarks: [
@@ -76,7 +76,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
         },
         {
           title: 'Orta yaşlı apartman daireleri',
-          text: 'Karşıyaka\'nın 80\'ler ve 90\'lar apartmanlarında kaçak akım rölesi olmayan sigorta kutuları yaygın. Röle ekliyor, çalışmayan prizleri onarıyor, mutfak ve banyo hatlarını ayırıyoruz.',
+          text: 'Karşıyaka\'nın 80\'ler ve 90\'lar apartmanlarında kaçak akım rölesi olmayan sigorta kutuları yaygın. Röle ekliyor, çalışmayan prizleri tamir ediyor, mutfak ve banyo hatlarını ayırıyoruz.',
         },
         {
           title: 'Avize ve aydınlatma değişimi',
@@ -174,7 +174,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
       subtitle: 'OSTİM\'deki üretim tesislerinde makine otomasyonu, kumanda panosu ve fabrika elektrik altyapısı için Sincan merkezli elektrikçi.',
       intro: [
         'OSTİM\'de üretim yapan bir işletmenin elektrik ihtiyacı sıradan bir arıza servisiyle sınırlı değil. Makinelerin kumanda panoları, sürücüler, sensör hatları ve otomasyon sistemleri birbirine bağlı çalışıyor; birindeki hata bütün hattı durdurabiliyor. Demir Elektrik olarak Ostim elektrikçi hizmetimizi tam da bu ihtiyaca göre şekillendirdik: makineyi tanıyan, panoyu okuyabilen ve arızayı şemadan takip edebilen bir ekip.',
-        'OSTİM\'deki küçük ve orta ölçekli tesislerde iş makinesi elektrik onarımı, kumanda panosu yenileme, kontaktör ve röle değişimi, motor bağlantıları ve pano içi kablolama işlerini yapıyoruz. Yeni bir üretim hattı kurulacaksa ana dağıtım panosundan makine başına kadar üç faz altyapıyı biz çekiyor, kompanzasyon ve topraklama ölçümüyle tamamlıyoruz.',
+        'OSTİM\'deki küçük ve orta ölçekli tesislerde iş makinesi elektrik tamiri, kumanda panosu yenileme, kontaktör ve röle değişimi, motor bağlantıları ve pano içi kablolama işlerini yapıyoruz. Yeni bir üretim hattı kurulacaksa ana dağıtım panosundan makine başına kadar üç faz altyapıyı biz çekiyor, kompanzasyon ve topraklama ölçümüyle tamamlıyoruz.',
         'Sincan\'daki merkezimiz OSTİM\'e Ankara Çevre Yolu üzerinden 20–25 dakika mesafede. Ostim\'de çalışma saatleri içinde ulaşılabilir bir elektrikçi arayan işletmeler için sabah 08:00\'den akşam 23:00\'e kadar telefonumuz açık.',
       ],
       highlightedServices: ['is-makinesi-elektrik-otomasyonu', 'fabrika-elektrik', 'elektrik-pano-montaji', 'led-aydinlatma'],
@@ -195,7 +195,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
       landmarks: [
         'OSTİM Organize Sanayi Bölgesi',
         'Ostim Metro İstasyonu',
-        'OSTİM Teknik Üniversitesi',
+        'OSTİM Organize Sanayi',
         '100. Yıl Bulvarı',
         'Uzayçağı Caddesi',
         'OSTİM Teknopark',
@@ -212,7 +212,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
         },
         {
           q: 'Ostim\'de fabrika bakım anlaşması yapıyor musunuz?',
-          a: 'Ostim\'deki tesisler için periyodik pano kontrolü ve bakım hizmeti veriyoruz; kapsamı ve sıklığı keşif sonrasında birlikte belirliyoruz.',
+          a: 'Ostim\'deki tesisler için düzenli pano kontrolü ve bakım hizmeti veriyoruz; kapsamı ve sıklığı keşif sonrasında birlikte belirliyoruz.',
         },
       ],
       seoTitle: 'Ostim Elektrikçi | Makine Otomasyonu ve Fabrika Pano | Demir Elektrik',
@@ -226,9 +226,9 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
     districtSlug: 'yenimahalle-elektrikci',
     content: {
       h1: 'Şentepe Elektrikçi',
-      subtitle: 'Kentsel dönüşümle yenilenen Şentepe\'de yeni bina tesisatı, eski ev onarımı ve yamaç sokaklarda arıza servisi.',
+      subtitle: 'Kentsel dönüşümle yenilenen Şentepe\'de yeni bina tesisatı, eski ev tamiri ve yamaç sokaklarda arıza servisi.',
       intro: [
-        'Şentepe son yıllarda hızla değişiyor: gecekondu sokaklarının yerini kentsel dönüşüm siteleri ve yeni apartmanlar alıyor, ama arada hâlâ eski müstakil evler ve tek katlı yapılar duruyor. Bu ikili yapı, Şentepe\'de elektrikçi olarak hem yeni bina tesisatı çekmemizi hem de eski evlerdeki tehlikeli tesisatı onarmamızı gerektiriyor. Demir Elektrik olarak Şentepe\'nin iki yüzünü de tanıyoruz.',
+        'Şentepe son yıllarda hızla değişiyor: gecekondu sokaklarının yerini kentsel dönüşüm siteleri ve yeni apartmanlar alıyor, ama arada hâlâ eski müstakil evler ve tek katlı yapılar duruyor. Bu ikili yapı, Şentepe\'de elektrikçi olarak hem yeni bina tesisatı çekmemizi hem de eski evlerdeki tehlikeli tesisatı tamir etmemizi gerektiriyor. Demir Elektrik olarak Şentepe\'nin iki yüzünü de tanıyoruz.',
         'Yeni yapılan binalarda müteahhit ve bina yönetimleriyle çalışıp daire tesisatı, ortak alan aydınlatması, asansör ve hidrofor beslemesi ile sayaç panosu düzenini kuruyoruz. Dönüşümü beklemeyen eski evlerde ise kaçak akım rölesi ekleme, sigorta kutusu değişimi ve açıkta kalan kabloların düzenlenmesi gibi işlerle evi güvenli hale getiriyoruz.',
         'Şentepe elektrikçi çağrılarına Sincan\'daki merkezimizden yaklaşık yarım saatte ulaşıyoruz. Yamaçtaki dar ve dik sokakları bildiğimiz için adresi kolay buluyor, arıza ya da tesisat işini keşif sonrası net fiyatla yapıyoruz.',
       ],
@@ -312,7 +312,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
       faq: [
         {
           q: 'Yeşilevler\'de apartmanımızın merdiven otomatiği bozuldu, siz bakıyor musunuz?',
-          a: 'Evet. Yeşilevler\'deki apartmanlarda merdiven otomatiği, sensörlü aydınlatma ve ortak alan sigorta arızalarını bina yönetimi adına onarıyoruz.',
+          a: 'Evet. Yeşilevler\'deki apartmanlarda merdiven otomatiği, sensörlü aydınlatma ve ortak alan sigorta arızalarını bina yönetimi adına tamir ediyoruz.',
         },
         {
           q: 'Yeşilevler\'de bina yönetimi olarak sizinle düzenli çalışabilir miyiz?',
@@ -392,7 +392,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
       subtitle: 'Yenimahalle\'nin güneyinde, AŞTİ ve Söğütözü\'ne komşu Emniyet Mahallesi\'nde ofis, daire ve öğrenci evleri için elektrikçi.',
       intro: [
         'Emniyet Mahallesi, Yenimahalle\'nin Çankaya\'ya dokunduğu güney ucunda; bir yanında Gazi Üniversitesi kampüsü, öte yanında AŞTİ ve Söğütözü\'nün iş kuleleri var. Bu konum mahalleye karışık bir doku veriyor: öğrenci evleri, ofis olarak kullanılan daireler, klinik ve muayenehaneler ile yerleşik ailelerin oturduğu apartmanlar aynı sokakta. Emniyet\'te elektrikçi arayanların talepleri de bu çeşitliliği yansıtıyor.',
-        'Demir Elektrik olarak Emniyet\'te ofise dönüştürülen dairelerde priz ve data hattı düzenlemesi, muayenehanelerde cihazlar için ayrı hat ve kesintisiz güç kaynağı bağlantısı, kiralık öğrenci dairelerinde sigorta ve priz onarımı, yerleşik ailelerde avize ve aydınlatma montajı yapıyoruz. İş yeri ve konut işlerinin iç içe olması bizim için avantaj; aynı binada iki farklı işi tek ziyarette bitirebiliyoruz.',
+        'Demir Elektrik olarak Emniyet\'te ofise dönüştürülen dairelerde priz ve data hattı düzenlemesi, muayenehanelerde cihazlar için ayrı hat ve kesintisiz güç kaynağı bağlantısı, kiralık öğrenci dairelerinde sigorta ve priz tamiri, yerleşik ailelerde avize ve aydınlatma montajı yapıyoruz. İş yeri ve konut işlerinin iç içe olması bizim için avantaj; aynı binada iki farklı işi tek ziyarette bitirebiliyoruz.',
         'Emniyet, Sincan\'dan Anadolu Bulvarı ve Konya Yolu bağlantısıyla yaklaşık 30 dakika. Emniyet elektrikçi çağrıları için 08:00–23:00 arasında ulaşılabiliriz; keşif sonrası net fiyat verir, randevu saatine uyarız.',
       ],
       highlightedServices: ['elektrik-tesisati', 'magaza-elektrik-tesisati', 'avize-montaji', 'elektrik-ariza'],

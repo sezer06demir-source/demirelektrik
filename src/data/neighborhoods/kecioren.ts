@@ -202,7 +202,7 @@ export const keciorenNeighborhoods: Neighborhood[] = [
       faq: [
         {
           q: 'Ayvalı\'daki apartmanımız için düzenli elektrik bakımı yapıyor musunuz?',
-          a: 'Evet. Bina yönetimiyle anlaşarak Ayvalı\'daki apartmanlarda sayaç panosu, kolon hattı, hidrofor ve merdiven aydınlatması için periyodik kontrol yapıyoruz.',
+          a: 'Evet. Bina yönetimiyle anlaşarak Ayvalı\'daki apartmanlarda sayaç panosu, kolon hattı, hidrofor ve merdiven aydınlatması için düzenli kontrol yapıyoruz.',
         },
         {
           q: 'Ayvalı\'da dairemizde kaçak akım rölesi sürekli atıyor, gelir misiniz?',
