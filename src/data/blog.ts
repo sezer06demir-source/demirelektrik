@@ -1978,6 +1978,70 @@ export const posts: BlogPost[] = [
       { label: "29 Ekim'de Eski Dairede Topraklama Yoksa Ne Olur?", href: '/rehber/29-ekim-elektrikci-topraklama-yok' },
     ],
   },
+  {
+    slug: 'elvankent-priz-isinmasi-notr-gevsemesi',
+    title: 'Elvankent Elektrikçi 0506 254 76 78 | Priz Isınması ve Gevşek Nötr: Hangi İşaretlere Bakılır?',
+    description:
+      "Elvankent'in 90'lı yılların sonunda teslim edilen bloklarında priz ısınması ve nötr gevşemesi en sık gördüğümüz arızalardan. Hangi işaretlere bakılır, nasıl bulunur? Demir Elektrik: 0506 254 76 78.",
+    keyword: 'Elvankent elektrikçi',
+    date: '2026-12-18',
+    readingMin: 6,
+    excerpt:
+      "Elvankent'in yirmi yılı aşan bloklarında priz ısınması ve gevşek nötr bağlantısı, aylarca fark edilmeden duran ama yangına kadar gidebilen bir arıza. Hangi işaretlere bakılması gerektiğini sahadan örneklerle anlatıyoruz.",
+    intro:
+      "Elvankent'teki sitelere Yenikent'teki dükkanımızdan her gün çıkıyoruz ve son aylarda gelen çağrıların önemli bir kısmı aynı konuda: duvardaki bir priz ısınıyor ya da ışıklar birden parlayıp kısılıyor. Elvan Mahallesi'nin bloklarının çoğu 1990'ların sonunda teslim edildi; o günün yüküne göre çekilmiş hatlar bugün klima, ankastre fırın ve ısıtıcıyı aynı anda taşımaya çalışınca bağlantı noktaları önce ısınıyor, sonra gevşiyor.",
+    sections: [
+      {
+        h: "Duvardaki priz ısınıyorsa bu ne anlama gelir?",
+        p: [
+          "Kısa cevap: bu çoğu zaman o prizin içindeki bağlantının gevşediğinin işaretidir, ciddiye alınması gerekir. Akım daralan bir temas noktasından geçmeye zorlanınca orada ısı üretir; bu ısı zamanla plastiği eritip is izi bırakır.",
+          "Elvankent Çarşı yakınındaki bir dairede ocak prizinin kapağı elle tutulamayacak kadar ısınmıştı; açtığımızda klemens vidası gevşemiş, bakır tel kararmıştı. Bağlantıyı yeniden yapıp prizi değiştirdik, aynı sorun bir daha tekrarlamadı.",
+        ],
+      },
+      {
+        h: "Işıklar birden parlayıp kısılıyorsa sebep nötr mü?",
+        p: [
+          "Kısa cevap: evet, çoğunlukla ana nötr bağlantısının gevşediğinin belirtisidir ve ciddiye alınmalıdır; fark ettiğiniz an ana şalteri indirip elektrikçi çağırmak doğru olur. Nötr gevşediğinde fazlar arasındaki denge bozulur, bazı cihazlara normalden fazla, bazılarına eksik gerilim gider.",
+          "Elvankent'teki bir blokta bir dairede televizyon ve buzdolabı art arda arızalanmıştı; sayaç çıkışındaki nötr klemensini kontrol ettiğimizde bağlantı gevşemiş, kıvılcımlanma izi bırakmıştı. Klemensi yenileyip sıkılığını ölçerek teslim ettik.",
+        ],
+      },
+      {
+        h: "Ankastre fırın ve klima aynı anda çalışınca sigorta neden atıyor?",
+        p: [
+          "Kısa cevap: o hat ikisinin toplam yükünü taşıyamıyor demektir; çözüm genelde yeni bir hat çekmektir, sigortayı büyütmek değildir. Elvankent'in eski mutfak tesisatı çoğu zaman tek bir priz grubuna göre çekilmiş, sonradan eklenen ankastre set bu grubu zorluyor.",
+          "Mutfağını yenileyen bir Elvankent sakininin evinde fırın ve klima aynı anda devreye girince sigorta kalkıyordu; ankastre için ayrı, uygun kesitte bir hat çekip kendi sigortasına bağladık, o günden beri sorun yaşanmadı.",
+        ],
+      },
+      {
+        h: "Panoda kaçak akım rölesi yoksa ya da tek röle bütün evi koruyorsa ne risk taşır?",
+        p: [
+          "Kısa cevap: risklidir, çünkü tek bir hattaki kaçak bütün evin elektriğini keser ve bazı panolarda röle hiç yoktur. Elvankent'in otomatları yıpranmış eski kutularında bu iki durumu da sık görüyoruz.",
+          "Kutuyu otomat sigortalı, kaçak akım röleli yeni panoyla değiştirip hatları mutfak, banyo ve klima diye ayırıp etiketliyoruz; böylece bir arıza çıktığında evin tamamı değil sadece ilgili bölüm etkileniyor.",
+        ],
+      },
+      {
+        h: "Elvankent'e ne zaman, nasıl geliyoruz?",
+        p: [
+          "Yenikent'teki dükkanımızdan Elvankent'e her gün gidip geliyoruz; haftanın yedi günü 08:00-23:00 arası 0506 254 76 78'den ulaşabilirsiniz. Arızayı kısaca anlatırsanız yanımıza doğru malzemeyi alıp geliyoruz.",
+          "İşe başlamadan önce ne yapacağımızı ve fiyatını söylüyoruz, onayınız olmadan işlem yapmıyoruz. Site yönetimleri için merdiven otomatiği, sensörlü armatür ve bina ana panosu bakımını da yapıyoruz.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Elvankent'te duvardaki priz ısınıyor, kullanmaya devam edebilir miyim?", a: 'Etmeyin; bu genelde gevşemiş bir bağlantının işaretidir ve zamanla yangına kadar gidebilir. Prizi açıp bağlantıyı kontrol ediyor, kararmışsa değiştiriyoruz.' },
+      { q: "Işıklar birden parlayıp kısılırsa ne yapmalıyım?", a: 'Ana şalteri hemen indirin ve elektrikçi çağırın; bu nötr bağlantısındaki bir gevşemenin işareti olabilir ve televizyon, buzdolabı gibi cihazlara zarar verebilir.' },
+      { q: "Ankastre fırınım ve klimam aynı anda çalışınca sigorta atıyor, sigortayı mı büyütmeliyim?", a: 'Hayır, sigortayı büyütmek kabloyu tehlikeye atar. Doğru çözüm, ankastre ya da klima için ayrı ve uygun kesitte bir hat çekmektir.' },
+      { q: "Elvankent'teki eski panomda kaçak akım rölesi yok, taktırmalı mıyım?", a: 'Kesinlikle evet, can güvenliği için en öncelikli iştir. Panoyu otomat sigortalı, kaçak akım röleli yeni bir kutuyla değiştirip hatları ayırıyoruz.' },
+      { q: "Elvankent'e aynı gün geliyor musunuz?", a: 'Evet, Yenikent\'teki dükkanımızdan her gün gidiyoruz; aradığınızda kaçta orada olacağımızı açıkça söylüyoruz.' },
+    ],
+    related: [
+      { label: 'Elvankent Elektrikçi', href: '/hizmet-bolgeleri/etimesgut-elektrikci/elvankent-elektrikci' },
+      { label: 'Etimesgut Elektrikçi', href: '/hizmet-bolgeleri/etimesgut-elektrikci' },
+      { label: 'Etimesgut Sigorta ve Ana Şalter', href: '/etimesgut-sigorta-ana-salter' },
+      { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
+      { label: 'Sitede Elektrik Gitti: Yönetimi mi, Elektrikçiyi mi Aramalı?', href: '/rehber/eryaman-elektrikci-sitede-elektrik-gitti' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
