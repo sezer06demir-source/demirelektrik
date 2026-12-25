@@ -2042,6 +2042,75 @@ export const posts: BlogPost[] = [
       { label: 'Sitede Elektrik Gitti: Yönetimi mi, Elektrikçiyi mi Aramalı?', href: '/rehber/eryaman-elektrikci-sitede-elektrik-gitti' },
     ],
   },
+  {
+    slug: 'menderes-mahallesi-elektrik-tesisati-yenileme',
+    title: 'Menderes Mahallesi Elektrikçi 0506 254 76 78 | Eski Apartmanlarda Elektrik Tesisatı Ne Zaman Tam Yenilenir?',
+    description:
+      "Menderes Mahallesi'ndeki eski apartmanlarda tesisat tam mı yenilenmeli, yoksa kısmi tamir mi yeter? Alüminyum kablo, yüklü hatlar ve karar sürecini anlatıyoruz. Demir Elektrik: 0506 254 76 78.",
+    keyword: 'Menderes Mahallesi elektrik tesisatı',
+    date: '2026-12-25',
+    readingMin: 6,
+    excerpt:
+      "Menderes Mahallesi'ndeki eski apartmanlarda tesisatın tam yenilenmesi mi gerektiği, yoksa kısmi bir tamirin yeteceği sık sorulan bir soru. Nasıl karar verdiğimizi ve hangi işaretlere baktığımızı anlatıyoruz.",
+    intro:
+      "Alparslan Caddesi'ndeki dükkanımızdan Menderes Mahallesi'ne her gün çıkıyoruz ve son dönemde gelen çağrıların bir kısmı aynı soruyla bitiyor: \"tesisatı baştan mı yenilemeliyiz, yoksa sadece şu arızalı kısmı mı düzeltelim?\" Mahalledeki apartmanların çoğu Yenikent'in ilk kurulduğu yıllarda yapıldı; o dönemin kablosu ve pano anlayışı bugünün yüküyle aynı değil.",
+    sections: [
+      {
+        h: "Menderes'teki eski apartmanlarda tesisat ne zaman gerçekten yenilenmeli?",
+        p: [
+          "Kısa cevap: kablo türü eskiyse, sık arıza tekrarlıyorsa ya da pano evin bugünkü yüküne yetmiyorsa tam yenileme düşünülmeli; tek bir hat sorunluysa kısmi tamir yeterli olabilir. Bu kararı vermeden önce panoyu açıp kabloların durumuna, yalıtımın sertleşip sertleşmediğine bakıyoruz.",
+          "Ayaş Sokak üzerindeki bir apartmanda daire sahibi üç yılda dört kez sigorta tamiri yaptırmıştı; baktığımızda sorun hep aynı eski hattan çıkıyordu. O hattı baştan çektik, üç yıldır aynı daireden arıza çağrısı gelmedi.",
+        ],
+      },
+      {
+        h: 'Kablonun alüminyum mu bakır mı olduğu nasıl anlaşılır, neden önemli?',
+        p: [
+          "Kısa cevap: pano kapağını açıp kablonun rengine ve klemens bağlantısına bakarak anlarız; alüminyum kablo zamanla gevşeyip ısınmaya daha yatkındır. Yenikent'in ilk yapılan bloklarında bu dönemin malzeme alışkanlığı yüzünden alüminyum kablo hâlâ sık görülüyor.",
+          "Kıbrıs Caddesi'ndeki bir sitede birkaç dairede klemens bağlantılarının kararmış olduğunu gördük; sebep alüminyumun bakıra göre daha hızlı genleşip büzülmesi ve bağlantıyı gevşetmesiydi. Bu daireleri bakır hatla yeniledik.",
+        ],
+      },
+      {
+        h: 'Tam yenileme mi, kısmi tamir mi: bu kararı neye göre veriyoruz?',
+        p: [
+          "Kısa cevap: tek bir oda ya da hat sorunluysa kısmi tamir mantıklıdır; ama panonun tamamı eskiyse ve birden fazla hat aynı belirtiyi veriyorsa tam yenileme uzun vadede daha ucuza gelir. Menderes'teki bir dairede mutfak hattı sorunluydu ama panonun geri kalanı sağlamdı; sadece o hattı yeniledik.",
+          "Buna karşılık Alparslan Caddesi yakınındaki bir apartman dairesinde hem mutfak hem banyo hattı hem de pano aynı anda sorun veriyordu; orada tam yenileme önerdik, çünkü kısmi tamirler birbiri ardına tekrarlayacaktı.",
+        ],
+      },
+      {
+        h: 'Mutfak ve banyo hatları neden yenilemede öncelikli tutuluyor?',
+        p: [
+          "Kısa cevap: bu hatlar hem en yüklü cihazları taşır hem de su ile yakın çalışır, bu yüzden bir arızanın sonucu diğer odalara göre daha ağır olabilir. Fırın, ısıtıcı ve çamaşır makinesi gibi cihazlar eski bir hattı hızla zorlar.",
+          "Menderes'teki bir dairede banyo hattında kaçak akım rölesi yoktu, kablo da ince kesitliydi; önce o hattı doğru kesitle yeniledik, sonra uygun röleyi taktık. Mutfak ve banyoyu önceliklendirmek, en riskli noktayı en erken kapatmak demek.",
+        ],
+      },
+      {
+        h: 'Cadde üzerindeki dükkanlarda tesisat yenileme iş yerini kapatmayı gerektirir mi?',
+        p: [
+          "Kısa cevap: genelde hayır; Alparslan ve Kıbrıs Caddesi'ndeki dükkanlarda bu işi kapanıştan sonra ya da sabah açılıştan önce bitiriyoruz. Vitrin, raf LED'i ve pano hatlarını önceden planlayıp malzemeyi dükkana götürerek işi tek seferde tamamlıyoruz.",
+          "Bir market sahibi soğutucu dolaplarının kesintisiz çalışması gerektiğini söylemişti; o hattı en son kesip en önce bağladık, dolaplar bir dakikadan fazla elektriksiz kalmadı.",
+        ],
+      },
+      {
+        h: "Menderes'e ne zaman, nasıl geliyoruz?",
+        p: [
+          "Alparslan Caddesi No:24'teki dükkanımız Menderes'in içinde; 08:00-23:00 arası 0506 254 76 78'den ulaşabilirsiniz. Arızayı kısaca anlatırsanız ihtiyaç duyacağımız malzemeyi yanımıza alıp geliyoruz.",
+          "Tesisatı incelemeden kesin bir karar vermiyoruz; önce pano ve hatları yerinde görüp ne yapacağımızı ve fiyatını söylüyoruz, onayınız olmadan işe başlamıyoruz.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Menderes'teki evim 30 yıllık, tesisatı tamamen mi yenilemeliyim?", a: 'Mutlaka değil; önce panoyu ve kabloları inceleyip karar veriyoruz. Tek bir hat sorunluysa kısmi tamir yeterli olabilir, panonun tamamı eskiyse tam yenileme daha mantıklı olur.' },
+      { q: 'Evimde alüminyum kablo olduğunu nasıl anlarım?', a: 'Pano kapağını açıp kablonun rengine ve klemens bağlantısına bakarak anlıyoruz; alüminyum kablo zamanla gevşeyip ısınmaya bakırdan daha yatkındır. Emin değilseniz yerinde kontrol ediyoruz.' },
+      { q: 'Tesisat yenileme bir dairede ne kadar sürer?', a: 'Kısmi bir hat yenileme genelde bir gün içinde biter; tam yenileme dairenin büyüklüğüne göre birkaç gün sürebilir. Başlamadan önce süreyi net söylüyoruz.' },
+      { q: 'Dükkanımda tesisat yenilerken işi kapatmak zorunda mıyım?', a: 'Çoğunlukla hayır; Alparslan ve Kıbrıs Caddesi\'ndeki dükkanlarda bu işi kapanıştan sonra ya da açılıştan önce bitiriyoruz, soğutucu gibi kesintisiz kalması gereken hatları en son kesiyoruz.' },
+    ],
+    related: [
+      { label: 'Menderes Mahallesi Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/menderes-elektrikci' },
+      { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
+      { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
+      { label: 'Menderes Mahallesi\'nde Akşam ve Pazar Günü Elektrikçi', href: '/rehber/menderes-mahallesi-aksam-pazar-elektrikci' },
+    ],
+  },
 ];
 
 export function getPost(slug: string): BlogPost | undefined {
