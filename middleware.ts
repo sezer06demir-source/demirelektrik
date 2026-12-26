@@ -851,6 +851,15 @@ setTimeout(function(){
 
 /* ----------------------------------------------------------------------------- ana akış */
 
+/** Arama butonu sayacı satırı (AramaSayaci bileşeni). IP bilerek boş: reklam IP hariç tutma sayımını etkilemez. */
+function aramaSatiri(q: URLSearchParams): string | null {
+  const dugme = q.get('a');
+  if (dugme !== 'tel' && dugme !== 'wa') return null;
+  const yol = (v: string | null) => (v ?? '').replace(/[^\w/-]/g, '').slice(0, 120) || '/';
+  const kaynak = (q.get('k') ?? '').replace(/[^a-z-]/g, '').slice(0, 12) || 'dogrudan';
+  return `buton:${dugme} kaynak:${kaynak} ${yol(q.get('p'))} giris:${yol(q.get('g'))}`;
+}
+
 export default async function middleware(req: Request, ctx?: { waitUntil?: (p: Promise<unknown>) => void }): Promise<Response | undefined> {
   const url = new URL(req.url);
 
@@ -950,6 +959,15 @@ export default async function middleware(req: Request, ctx?: { waitUntil?: (p: P
     return deny(403, 'Bu site yalnızca hizmet verdiğimiz bölgelerden erişime açıktır.');
   }
 
+  // 6d) /api/arama — arama/WhatsApp düğmesine hangi sayfadan basıldığı; tabloya "ARAMA-BUTONU" satırı olarak yazılır.
+  if (path === '/api/arama') {
+    const satir = aramaSatiri(url.searchParams);
+    if (satir && IPLOG_URL && IPLOG_TOKEN && ctx?.waitUntil) {
+      const payload = JSON.stringify({ t: IPLOG_TOKEN, s: IPLOG_SITE, ip: '', g: 'ARAMA-BUTONU', p: satir, c: country ?? '', ua: /mobi|android|iphone/.test(ua) ? 'telefon' : 'bilgisayar' });
+      ctx.waitUntil(fetch(IPLOG_URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: payload }).catch(() => undefined));
+    }
+    return new Response(null, { status: 204, headers: { 'cache-control': 'no-store, private', 'x-robots-tag': 'noindex' } });
+  }
 
   // 7) Saldırı modu: JS doğrulama çerezi olmayan istemciye meydan okuma sayfası.
   //    Çerezi yazamayan tarayıcılar (çerez kapalı) JS'in eklediği __chk=1 işaretiyle döngüye girmeden geçer.

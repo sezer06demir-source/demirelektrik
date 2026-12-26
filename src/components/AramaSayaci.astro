@@ -1,0 +1,62 @@
+---
+/**
+ * Arama butonu sayacı: tel: ve WhatsApp bağlantısına basılınca hangi sayfadan basıldığını /api/arama'ya bildirir.
+ * İsim, telefon, IP ve çerez tutulmaz. Aynı sayfa açılışında her düğme bir kez sayılır.
+ * Oturumun ilk kaynağı ve giriş sayfası sessionStorage'da durur, sekme kapanınca silinir.
+ */
+---
+
+<script>
+  const KEY = 'sayac_giris';
+  const params = new URLSearchParams(location.search);
+  const ref = document.referrer || '';
+  let host = '';
+  try {
+    host = ref ? new URL(ref).hostname : '';
+  } catch {
+    /* bozuk yönlendiren adresi: yok say */
+  }
+
+  const reklam = !!(params.get('gclid') || params.get('gbraid') || params.get('wbraid'));
+  const sosyal =
+    !!(params.get('fbclid') || params.get('ttclid') || params.get('igshid')) ||
+    /(^|\.)(instagram|facebook|tiktok|twitter|x|youtube|pinterest)\.com$|(^|\.)t\.co$/.test(host) ||
+    /(Instagram|FBAN|FBAV|FB_IAB|TikTok|musical_ly|Bytedance)/i.test(navigator.userAgent || '');
+  const kaynak = reklam
+    ? 'reklam'
+    : sosyal
+      ? 'sosyal'
+      : /(^|\.)google\./.test(host)
+        ? 'google'
+        : /(^|\.)(yandex|bing|duckduckgo)\./.test(host)
+          ? 'diger-arama'
+          : 'dogrudan';
+
+  let giris = `${kaynak}|${location.pathname}`;
+  try {
+    const onceki = sessionStorage.getItem(KEY);
+    if (onceki && !reklam) giris = onceki;
+    else sessionStorage.setItem(KEY, giris);
+  } catch {
+    /* sessionStorage kapalıysa yalnızca bu sayfanın bilgisi gönderilir */
+  }
+
+  const sayilan = new Set<string>();
+  document.addEventListener(
+    'click',
+    (event) => {
+      const href = (event.target as Element | null)?.closest?.('a[href]')?.getAttribute('href') ?? '';
+      const dugme = href.startsWith('tel:')
+        ? 'tel'
+        : /^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com)\//i.test(href)
+          ? 'wa'
+          : '';
+      if (!dugme || sayilan.has(dugme)) return;
+      sayilan.add(dugme);
+      const [k = '', g = ''] = giris.split('|');
+      const query = new URLSearchParams({ a: dugme, p: location.pathname, k, g });
+      fetch(`/api/arama?${query}`, { keepalive: true, cache: 'no-store', credentials: 'same-origin' }).catch(() => undefined);
+    },
+    true,
+  );
+</script>
