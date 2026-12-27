@@ -1578,6 +1578,7 @@ export const posts: BlogPost[] = [
       'Çankaya Yaşamkent’te yeni daireye taşınıyorsunuz: avize nereye, spot kaç tane, şerit LED nasıl? Taşınmadan önce aydınlatmayı planlamak için usta anlatıyor. Yaşamkent elektrikçi: 0506 092 58 16.',
     keyword: 'Çankaya Yaşamkent elektrikçi',
     date: '2026-11-19',
+    updated: '2026-12-27',
     readingMin: 6,
     image: '/images/rehber/yasamkent-elektrikci-yeni-daire-avize-spot-led.webp',
     imageAlt: 'Çankaya Yaşamkent elektrikçi: yeni dairede yemek masası üstüne asılan modern LED avize',
@@ -1615,6 +1616,13 @@ export const posts: BlogPost[] = [
         ],
       },
       {
+        h: 'Sarkıt mı, tavana yapışık mı? LED avize montajı',
+        p: [
+          'Kısa cevap: sarkıt avize masanın üstüne, tavana yapışık avize yatak odası ve antreye yakışır. Asma tavanla alçalmış odada sarkıt seçerseniz altından geçerken başınıza değebilir.',
+          'Asma tavanda tavana yapışık avizeyi alçıpanın arkasındaki profile ya da betona bağlarım. LED avize montajında sürücünün üstünü yalıtım malzemesiyle kapatmam, hava alması gerekir. Yaşamkent’te avize takma, eskisini sökme ve yer değiştirme için de avize montaj ustası olarak geliyorum.',
+        ],
+      },
+      {
         h: 'Yaşamkent’te montaja nasıl geliyorum?',
         p: [
           'Yaşamkent, Çayyolu, Ümitköy ve Alacaatlı tarafındaki dairelere her gün çıkıyorum. Avize, spot ve LED montajını aynı gün içinde bitiririm; fiyatı işe başlamadan söylerim. Haftanın her günü 08:00–23:00 arası 0506 092 58 16’dan ulaşabilirsiniz.',
@@ -1641,6 +1649,7 @@ export const posts: BlogPost[] = [
       },
     ],
     related: [
+      { label: 'Yaşamkent’te Kaçak Akım Rölesi Ara Ara Atıyorsa', href: '/rehber/yasamkent-kacak-akim-rolesi-ara-ara-atiyor' },
       { label: 'Çayyolu ve Yaşamkent Elektrikçi', href: '/hizmet-bolgeleri/cankaya-elektrikci/cayyolu-elektrikci' },
       { label: 'Avize Montajı', href: '/hizmetler/avize-montaji' },
       { label: 'Spot Montajı', href: '/hizmetler/spot-montaji' },
@@ -1797,6 +1806,7 @@ export const posts: BlogPost[] = [
       "Sincan Törekent'te yüksek blok dairelerde kaçak akım rölesi sürekli atıyorsa sebebi genelde nemli bir hat ya da arızalı bir cihazdır. Ustanın sırasıyla kontrol ettiği adımlar. Demir Elektrik: 0506 254 76 78.",
     keyword: 'Törekent kaçak akım rölesi',
     date: '2026-11-27',
+    updated: '2026-12-27',
     readingMin: 6,
     excerpt:
       "Törekent'in on katlı bloklarında röle attığında çoğu kişi önce sigortaları kontrol ediyor ama asıl sebep çoğu zaman banyo, mutfak hattında ya da bir cihazda. Nasıl daraltılır, anlattık.",
@@ -1832,6 +1842,13 @@ export const posts: BlogPost[] = [
         ],
       },
       {
+        h: 'Röle tutmuyor ya da ara ara atıyorsa',
+        p: [
+          'Hiç tutmayan röle, kaçağın o an sürdüğünü gösterir; arızalı hat ya da cihaz ayrılana kadar kurulmaz. Ara ara atan rölede ise kaçak gelip geçicidir, hangi saatte ve hangi cihaz çalışırken attığını yazmanız aramayı kısaltır.',
+          "Törekent'te kaçak akım rölesi montajı, ömrünü dolduran rölenin yenilenmesi ve sigorta şalter tamiri de yapıyoruz. Şalteri ısınan ya da sigortası yerinde durmayan panoda röleyle birlikte onları da ölçüyoruz.",
+        ],
+      },
+      {
         h: "Törekent'e geldiğimizde nasıl çalışıyoruz?",
         p: [
           "Önce panoyu ve röleyi kontrol ediyor, sonra hattı bölerek kaçağın kaynağını ölçüyoruz. Sebep bir cihazsa söylüyoruz, bir hatsa onu tamir ediyoruz; blok yönetiminin bilgisi gereken ortak alan işlerinde yöneticiyle birlikte ilerliyoruz. Sincan Yenikent'teki dükkanımızdan Törekent'e kısa sürede ulaşıyoruz, 08:00-23:00 arası her gün 0506 254 76 78'den arayabilirsiniz.",
@@ -1846,6 +1863,7 @@ export const posts: BlogPost[] = [
       { q: 'Röleyi değiştirince sorun tamamen biter mi?', a: 'Sadece rölenin kendisi arızalıysa evet. Ama çoğu zaman sebep rölede değil hatta veya cihazdadır; o yüzden değiştirmeden önce ölçüm yapıp gerçek kaynağı bulmak gerekir.' },
     ],
     related: [
+      { label: 'Törekent Avize Montajı', href: '/rehber/torekent-avize-montaji-tavana-yapisik-led' },
       { label: 'Törekent Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/torekent-elektrikci' },
       { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
       { label: 'Elektrik Arıza Tespiti', href: '/hizmetler/elektrik-ariza' },
@@ -2109,6 +2127,793 @@ export const posts: BlogPost[] = [
       { label: 'Sincan Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci' },
       { label: 'Ev Elektrik Tesisatı', href: '/hizmetler/ev-elektrik-tesisati' },
       { label: 'Menderes Mahallesi\'nde Akşam ve Pazar Günü Elektrikçi', href: '/rehber/menderes-mahallesi-aksam-pazar-elektrikci' },
+    ],
+  },
+  {
+    slug: 'cayyolu-kacak-akim-rolesi-atiyor-sigorta-salter-tamiri',
+    title: 'Çayyolu Elektrikçi 0506 092 58 16 | Kaçak Akım Rölesi Atıyor, Sigorta Şalter Tamiri',
+    description:
+      'Çayyolu’nda kaçak akım rölesi atıyor, bütün ev karanlıkta mı kalıyor? Villa ve dublekste röleyi attıran hat nasıl bulunur, röle ve şalter ne zaman yenilenir? Usta anlatıyor: 0506 092 58 16.',
+    keyword: 'Çayyolu kaçak akım rölesi',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/cayyolu-kacak-akim-rolesi-atiyor-sigorta-salter-tamiri.webp',
+    imageAlt: 'Çayyolu kaçak akım rölesi ve sigorta şalter tamiri: çok hatlı ev panosu',
+    excerpt:
+      'Üç katlı evde tek röle varsa bahçedeki ıslak bir armatür mutfağı da karanlıkta bırakır. Çayyolu’nda röle attığında kaçağın katını, hattını ve cihazını nasıl bulduğumuzu yazdık.',
+    intro:
+      'Çayyolu’ndaki villa ve dublekslerde kaçak akım rölesi attığında soru hep aynıdır: Bu kadar hattın hangisi? Bahçe, bodrum, ısı pompası, üç katın prizleri… Çoğu evde bunların hepsi tek bir röleye bağlıdır; o yüzden nerede sorun çıkarsa çıksın bütün ev gider. Kaçağı nasıl daralttığımızı ve röleyi neden katlara böldüğümüzü anlatalım.',
+    sections: [
+      {
+        h: 'Röle attı: arıza hangi katta?',
+        p: [
+          'Kısa cevap: kat panolarını sırayla devreden çıkarınca anlaşılır. Önce ana panodaki kat sigortalarını indirir, röleyi kurarız. Ardından katları birer birer veririz. Röle hangi katta düşerse aramaya orada devam ederiz.',
+          'Sonraki adımda kaçak akım pensiyle hatların üzerinden geçeriz. Pens, röle daha atmadan kaçağın kaç miliamper olduğunu gösterir. Böylece “şu priz olabilir” diye duvar açmak yerine ölçtüğümüz yere gideriz.',
+        ],
+      },
+      {
+        h: 'Isı pompası ve inverterli cihazlar için röle tipi önemli',
+        p: [
+          'Kısa cevap: inverterli klima, ısı pompası ve yeni nesil çamaşır makinesi olan evde A tipi röle kullanılmalıdır. Eski AC tipi röle, bu cihazların ürettiği dalgalı kaçağı doğru algılamayabilir.',
+          'Elektrikli araç şarj ünitesi varsa iş biraz daha değişir; ünitenin kendi korumasına bakılır ve hattı ayrı bir röleyle beslenir. Röleyi yenilerken yalnızca amperine değil, tipine de bakmamızın sebebi budur.',
+        ],
+      },
+      {
+        h: 'Tek röle yerine bölünmüş koruma',
+        p: [
+          'Büyük evde en rahat çözüm hatları gruplamaktır: iç prizler bir röleye, banyo ve ıslak hacimler ikinciye, bahçe ve dış hatlar üçüncüye. Yağmurda bahçe armatürü su alırsa yalnızca bahçe söner; buzdolabı ve modem çalışmaya devam eder.',
+          'Panoda yer varsa bu iş için kutuyu değiştirmek gerekmez. Yer yoksa kaç modül eksik olduğunu gösterir, pano büyütmenin ücretini baştan söyleriz.',
+        ],
+      },
+      {
+        h: 'Atan röle değil sigorta ya da şalterse',
+        p: [
+          'Test düğmesi olan eleman röledir; ince, tekli olanlar sigortadır; girişteki kalın kollu eleman ana şalterdir. Sigorta düştüyse o hatta fazla yük ya da kısa devre aranır. Şalterin kolu boşta kalıyor, kurulmuyor ya da gövdesi ısınıyorsa içi yıpranmıştır, yenisiyle değiştirilir.',
+          'Röle montajı, röle yenileme ve sigorta şalter tamiri için aynı ziyarette bakarız. Tutmayan ya da haftada bir, sebepsiz gibi görünen anlarda atan röle de buna dahildir. Çayyolu’na 08:00–23:00 arasında geliyoruz; numaramız 0506 092 58 16.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Çayyolu’nda kaçak akım rölesi montajı ne kadar sürer?', a: 'Panoda boş yer varsa tek rölenin takılması çoğu zaman bir saati bulmaz. Hatları iki üç gruba ayırmak yarım gün sürebilir.' },
+      { q: 'Röle atınca buzdolabım da kapanıyor, ayrılabilir mi?', a: 'Ayrılır. Buzdolabı hattını bahçe ve banyo hatlarından bağımsız bir röleye alırız; dışarıdaki kaçak buzdolabını etkilemez.' },
+      { q: 'Villada 300 mA röle yeterli mi?', a: 'Hayır. 300 mA röle yangına karşı ana girişte kullanılır. İnsanı korumak için priz ve banyo hatlarında 30 mA röle gerekir.' },
+    ],
+    related: [
+      { label: 'Çayyolu Elektrikçi', href: '/hizmet-bolgeleri/cankaya-elektrikci/cayyolu-elektrikci' },
+      { label: 'Dubleks ve Villada Ana Şalter Atıyorsa', href: '/rehber/cayyolu-elektrikci-dubleks-villa-ana-salter-atiyor' },
+      { label: 'Çayyolu Avize Montajı', href: '/rehber/cayyolu-avize-montaji-yuksek-tavan-kristal-sarkit' },
+      { label: 'Elektrik Pano Montajı', href: '/hizmetler/elektrik-pano-montaji' },
+    ],
+    hideBase: true,
+  },
+  {
+    slug: 'yasamkent-kacak-akim-rolesi-ara-ara-atiyor',
+    title: 'Yaşamkent Elektrikçi 0506 092 58 16 | Kaçak Akım Rölesi Ara Ara Atıyor',
+    description:
+      'Yaşamkent’te kaçak akım rölesi bazen gece, bazen günler sonra atıyor ve sebebi bulunamıyor mu? Ara ara atan rölenin sebepleri, tutulacak notlar ve kalıcı çözüm. Usta: 0506 092 58 16.',
+    keyword: 'Yaşamkent kaçak akım rölesi',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/yasamkent-kacak-akim-rolesi-ara-ara-atiyor.webp',
+    imageAlt: 'Yaşamkent kaçak akım rölesi: daire panosunda sigortalar ve alt sırada kaçak akım rölesi',
+    excerpt:
+      'Üç gün sorun yok, dördüncü gece ev karanlık. Yaşamkent’in yeni dairelerinde ara ara atan rölenin arkasında çoğu zaman tek bir büyük arıza değil, biriken küçük kaçaklar vardır.',
+    intro:
+      'Sürekli atan rölenin sebebini bulmak kolaydır; arıza oradadır, ölçersiniz. Zor olan, usta gelince sapasağlam duran, siz yatınca atan röledir. Yaşamkent’teki yeni binalarda tesisat genç olduğu halde bu şikâyet sık gelir. Çünkü mesele her zaman bozuk kablo değildir; evdeki elektronik cihaz sayısı da röleyi sınırına yaklaştırır.',
+    sections: [
+      {
+        h: 'Küçük kaçaklar toplanır, röle bir gün dolar',
+        p: [
+          'Kısa cevap: 30 mA’lik röle, üzerindeki bütün cihazların kaçağını toplayarak görür. Bilgisayar, televizyon, LED sürücüsü, klima ve çamaşır makinesinin filtreleri normal çalışırken bile çok az kaçak verir.',
+          'Tek tek hepsi sağlamdır. Fakat toplamı 15–20 mA’e gelmişse fırının ilk ısınması ya da şebekedeki kısa bir dalgalanma röleyi düşürmeye yeter. Bu durumda bozuk parça aramak yerine hatları iki röleye paylaştırmak gerekir.',
+        ],
+      },
+      {
+        h: 'Saatli çalışan cihazlara bakın',
+        p: [
+          'No-frost buzdolabı günde birkaç kez buz çözme rezistansını çalıştırır. Rezistans nem aldıysa röle tam o dakikalarda atar, kalan zamanda hiçbir şey olmaz. Termosifon, kombi ve bulaşık makinesinin ısıtma aşaması da aynı şekilde davranır.',
+          'Bunu yakalamanın yolu not tutmaktır. Rölenin attığı saati, o sırada çalışan cihazı ve havanın yağışlı olup olmadığını yazın. Üç dört kayıt çoğu zaman bize yönü gösterir.',
+        ],
+      },
+      {
+        h: 'Biz geldiğimizde röle atmıyorsa ne yaparız?',
+        p: [
+          'Atmasını beklemeyiz. Hatların yalıtımını ölçeriz, normal çalışmadaki toplam kaçağa bakarız, rölenin kaç miliamperde ve ne kadar sürede açtığını test cihazıyla kontrol ederiz. 30 mA yerine 12 mA’de açan bir röle yorulmuştur ve yenilenir.',
+          'Gevşek klemens de aralıklı arızanın sık sebebidir. Panodaki bütün bağlantıları bu ziyarette sıkar, kararmış uç varsa keser yeniden bağlarız.',
+        ],
+      },
+      {
+        h: 'Röle hiç kurulmaz hale gelirse',
+        p: [
+          'Ara ara atan röle bir gün tutmamaya başlarsa kaçak kalıcı olmuş demektir. Üst üste denemeyin; son taktığınız cihazın fişini çekin ve arayın. Sigorta atması, şalter tamiri, yeni röle montajı ve yenileme işlerini Yaşamkent’te aynı ekip yapıyor.',
+          'Her gün 08:00 ile 23:00 arasında 0506 092 58 16 açık. Tuttuğunuz notların fotoğrafını WhatsApp’tan yollarsanız yanımıza doğru ölçü aletini ve röleyi alıp çıkarız.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Kaçak akım rölesi geceleri neden atıyor?', a: 'Gece kendi kendine çalışan cihazlar (buzdolabı, termosifon, kombi) ve sabaha karşı artan nem en sık iki sebeptir. Saatleri not etmek hangisi olduğunu ayırır.' },
+      { q: 'Yeni binada röle neden atar, tesisat yeni değil mi?', a: 'Tesisat yeni olabilir, ama matkapla delinmiş kablo, gevşek klemens ya da çok sayıda elektronik cihazın toplam kaçağı yeni dairede de röleyi attırır.' },
+      { q: 'Ara ara atan röleyi değiştirsem geçer mi?', a: 'Yalnızca röle erken açıyorsa geçer. Bunu test cihazıyla birkaç dakikada anlarız; ölçmeden değiştirmek para kaybı olabilir.' },
+      { q: 'Usta gelene kadar evi kullanabilir miyim?', a: 'Röle kuruluyor ve yerinde duruyorsa evet. Çarpılma hissettiğiniz bir cihaz varsa fişini çekin ve dokunmayın.' },
+    ],
+    related: [
+      { label: 'Çayyolu ve Yaşamkent Elektrikçi', href: '/hizmet-bolgeleri/cankaya-elektrikci/cayyolu-elektrikci' },
+      { label: 'Yaşamkent’te Avize, Spot ve LED Montajı', href: '/rehber/yasamkent-elektrikci-yeni-daire-avize-spot-led' },
+      { label: 'Elektrik Arıza Tespiti', href: '/hizmetler/elektrik-ariza' },
+    ],
+    hideBase: true,
+  },
+  {
+    slug: 'umitkoy-kacak-akim-rolesi-yenileme-montaji',
+    title: 'Ümitköy Elektrikçi 0506 092 58 16 | Kaçak Akım Rölesi Yenileme ve Montajı',
+    description:
+      'Ümitköy’de test düğmesine basınca düşmeyen, yaşlanmış ya da hiç takılmamış kaçak akım rölesi nasıl yenilenir? Röle seçimi, şalter ve sigorta tamiri usta gözünden: 0506 092 58 16.',
+    keyword: 'Ümitköy kaçak akım rölesi',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/umitkoy-kacak-akim-rolesi-yenileme-montaji.webp',
+    imageAlt: 'Ümitköy kaçak akım rölesi yenileme: hatları sıralanmış, kapağı açık elektrik panosu',
+    excerpt:
+      'Hiç atmayan röle iyi röle demek değildir. Ümitköy’ün doksanlardan kalan sitelerinde test düğmesi çalışmayan rölelere sık rastlıyoruz. Ne zaman yenilenmeli, ne takılmalı?',
+    intro:
+      'Panonuzu açın, üzerinde “T” ya da “TEST” yazan düğmeyi bulun ve bir kez basın. Elektrik kesildiyse röleniz tepki veriyor. Kesilmediyse yıllardır korunduğunuzu sanıyor olabilirsiniz. Ümitköy’de 1990’larda kurulan sitelerde bazı panolarda röle o günden beri değişmemiş, bazılarında ise hiç takılmamıştır.',
+    sections: [
+      {
+        h: 'Test düğmesi ne söyler, ne söylemez?',
+        p: [
+          'Kısa cevap: düğme, rölenin mekanizmasının hareket ettiğini gösterir. Kaç miliamperde ve ne kadar hızlı açtığını göstermez; onu test cihazı ölçer.',
+          'Yıllarca hiç oynamayan mekanizma yapışabilir. Bu yüzden altı ayda bir düğmeye basmak iyi bir alışkanlıktır. Basınca düşmüyorsa röleyi beklemeden yeniletin, çünkü o andan itibaren evde can koruması yoktur.',
+        ],
+      },
+      {
+        h: 'Yenileme sırasında neye bakıyoruz?',
+        p: [
+          'Dairede tek faz varsa iki kutuplu, üç faz giren dublekste dört kutuplu röle takılır. Rölenin amperi önündeki şalterden düşük olmamalıdır; düşük seçilirse röle ısınır ve ömrü kısalır.',
+          'Nötrler de ayrılmalıdır. Rölenin arkasındaki nötrü başka bir hattın nötrüyle birleştirirseniz yeni röle ilk lambada atar. Eski panolarda en çok vakit alan kısım bu ayrımı düzgün yapmaktır.',
+        ],
+      },
+      {
+        h: 'Eski panoya yeni röle takılır mı?',
+        p: [
+          'Panoda ray ve boş modül varsa takılır. Kapak çatlamış, plastik sararmış, sigortalar farklı yıllardan toplanmışsa yalnızca röle eklemek yarım iş olur. O zaman kutuyu, sigortaları ve ana şalteri birlikte yenilemeyi öneririz.',
+          'İki seçeneğin ücretini de ayrı ayrı söyler, kararı size bırakırız. Kabloların durumu iyiyse duvara dokunmadan aynı gün biter.',
+        ],
+      },
+      {
+        h: 'Yeni röle taktırdım, bu kez atıyor',
+        p: [
+          'Bu genellikle kötü montaj değil, yıllardır var olan kaçağın ilk kez görünmesidir. Eski röle susuyordu, yenisi işini yapıyor. Çoğunlukla banyo aspiratörü, bahçe prizi ya da bodrumdaki pompa çıkar.',
+          'Kaçağı bulup gideririz; röleyi köprülemeyiz. Tutmayan, ara ara düşen röle, atan sigorta ve ısınan şalter için de Ümitköy’den 0506 092 58 16’yı arayabilirsiniz, akşam 23:00’e kadar açığız.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Kaçak akım rölesinin ömrü kaç yıl?', a: 'Kesin bir süre yoktur; nem, ısı ve açma sayısı belirler. On yılı geçen röleyi test cihazıyla ölçtürmek, düğmeye basınca düşmeyeni ise hemen değiştirmek gerekir.' },
+      { q: 'Topraklama yoksa röle işe yarar mı?', a: 'Röle, akım insan üzerinden toprağa geçtiğinde yine açar. Ama toprak hattı olsaydı cihazdaki kaçak size dokunmadan röleyi düşürürdü; ikisi birlikte olmalıdır.' },
+      { q: 'Yenileme sırasında elektrik ne kadar kesik kalır?', a: 'Yalnızca röle değişiyorsa kısa bir süre. Bütün pano yenileniyorsa birkaç saat; buzdolabını ve çalışma saatinizi düşünerek başlangıcı birlikte belirleriz.' },
+    ],
+    related: [
+      { label: 'Ümitköy Elektrikçi', href: '/hizmet-bolgeleri/cankaya-elektrikci/umitkoy-elektrikci' },
+      { label: 'Ümitköy Avize Montajı', href: '/rehber/umitkoy-avize-montaji-led-avize-titriyor' },
+      { label: 'Ümitköy’de Eski Site Evinin Tesisatı', href: '/rehber/umitkoy-elektrikci-eski-site-evi-tesisat' },
+      { label: 'Elektrik Pano Montajı', href: '/hizmetler/elektrik-pano-montaji' },
+    ],
+    hideBase: true,
+  },
+  {
+    slug: 'baglica-kacak-akim-rolesi-sigorta-tamiri',
+    title: 'Bağlıca Elektrikçi 0506 092 58 16 | Müstakil Evde Kaçak Akım Rölesi ve Sigorta Tamiri',
+    description:
+      'Bağlıca’da müstakil evde yağmur sonrası atan kaçak akım rölesi, su motorunda düşen sigorta ve bahçe hattı arızası. Röle montajı ve sigorta şalter tamiri için usta: 0506 092 58 16.',
+    keyword: 'Bağlıca kaçak akım rölesi',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/baglica-kacak-akim-rolesi-sigorta-tamiri.webp',
+    imageAlt: 'Bağlıca elektrikçi: usta, arızasına baktığı elektrik panosunun önünde',
+    excerpt:
+      'Bağlıca’nın bahçeli evlerinde röleyi attıran sebep çoğu zaman kapının dışındadır: toprak altı kablo, bahçe armatürü, su motoru. Dış hatları nasıl ayırdığımızı anlattık.',
+    intro:
+      'Apartman dairesinde elektrik dört duvarın içindedir. Bağlıca’daki müstakil evde ise bahçe kapısından kuyuya, kameriyeden garaja kadar uzanır. Kablo ne kadar dışarı çıkarsa su, don ve kürek darbesiyle o kadar karşılaşır. Bu yüzden Bağlıca’dan gelen röle çağrılarında önce eve değil, bahçeye bakarız.',
+    sections: [
+      {
+        h: 'Yağmurdan sonra atan röle bahçeyi gösterir',
+        p: [
+          'Kısa cevap: panoda dış hatların sigortasını indirin, röleyi kurun. Röle duruyorsa kaçak bahçededir ve evin içini güvenle kullanmaya devam edebilirsiniz.',
+          'Bahçede ilk bakılan yerler yere gömülü buatlar, kapağı kırık prizler ve camı çatlamış armatürlerdir. Toprak altındaki kablo ezilmişse iki ucundan yalıtımını ölçer, sağlam değilse boru içinde yenisini çekeriz.',
+        ],
+      },
+      {
+        h: 'Su motoru kalkarken sigorta düşüyorsa',
+        p: [
+          'Motor ilk anda normal akımının birkaç katını çeker. B tipi sigorta buna dayanamayıp atabilir; motor hattına C tipi sigorta ve motor koruma şalteri konur.',
+          'Motor uğulduyor ama dönmüyorsa sebep sigorta değildir. Kondansatör zayıflamış ya da pompa sıkışmıştır. Bu halde defalarca denemek sargıyı yakar, şalteri kapalı bırakın.',
+        ],
+      },
+      {
+        h: 'Üç faz girişli evde röle montajı',
+        p: [
+          'Bağlıca’daki büyük evlerin bir kısmına üç faz gelir. Girişe dört kutuplu röle takılır, arkasına bahçe ve ev için ayrı 30 mA röleler konabilir. Fazlara yük eşit dağıtılmazsa bir faz zorlanır, diğerleri boş kalır; montaj sırasında bunu da düzeltiriz.',
+          'Bahçe kapısı otomatiği, kamera ve alarmı bahçe aydınlatmasından ayırmanızı öneririz. Islanan bir lamba kapınızı ve kameranızı kapatmamalı.',
+        ],
+      },
+      {
+        h: 'Aynı ziyarette hangi işleri bitiriyoruz?',
+        p: [
+          'Tutmayan röle, haftada bir kendi kendine düşen röle, rölesi olmayan panoya montaj, eskiyenin yenilenmesi, atan sigorta ve ısınan ana şalter. Araçta bunların yedeği bulunur; bahçede kazı gerekiyorsa onu ayrıca planlarız.',
+          'Bağlıca için numaramız 0506 092 58 16, çalışma saatimiz 08:00–23:00. Ararken evin tek faz mı üç faz mı olduğunu bilmiyorsanız panonun fotoğrafı yeter.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Bahçe aydınlatması için ayrı röle şart mı?', a: 'Çok faydalıdır. Dış hat su aldığında yalnızca bahçe söner, evin prizleri ve buzdolabı etkilenmez.' },
+      { q: 'Toprak altındaki kabloda arıza varsa bütün bahçe kazılır mı?', a: 'Genellikle hayır. Hattı buatlardan bölüp hangi parçanın bozuk olduğunu ölçeriz; yalnızca o bölüm açılır.' },
+      { q: 'Bağlıca’ya aynı gün geliyor musunuz?', a: 'Çoğu gün evet. Elektriğin tamamı gittiyse ya da yanık kokusu varsa bunu telefonda söyleyin, sırayı ona göre düzenleriz.' },
+    ],
+    related: [
+      { label: 'Bağlıca Elektrikçi', href: '/hizmet-bolgeleri/etimesgut-elektrikci/baglica-elektrikci' },
+      { label: 'Bağlıca Avize Montajı', href: '/rehber/baglica-avize-montaji-led-sarkit-tavana-yapisik' },
+      { label: 'Etimesgut Kaçak Akım Rölesi', href: '/etimesgut-kacak-akim-rolesi' },
+      { label: 'Villa Elektrik Tesisatı', href: '/hizmetler/villa-elektrik-tesisati' },
+    ],
+  },
+  {
+    slug: 'pinarbasi-sigorta-salter-tamiri-kacak-akim-rolesi-montaji',
+    title: 'Sincan Pınarbaşı Elektrikçi 0506 254 76 78 | Sigorta Şalter Tamiri, Kaçak Akım Rölesi Montajı',
+    description:
+      'Sincan Pınarbaşı’ndaki eski dairelerde buşonlu sigorta, ısınan şalter ve rölesiz pano. Kaçak akım rölesi montajı nasıl yapılır, topraksız evde ne değişir? Usta: 0506 254 76 78.',
+    keyword: 'Pınarbaşı sigorta şalter tamiri',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/pinarbasi-sigorta-salter-tamiri-kacak-akim-rolesi-montaji.webp',
+    imageAlt: 'Pınarbaşı sigorta şalter tamiri: ölçü aletiyle kontrol edilen, kapağı açık şalter panosu',
+    excerpt:
+      'Pınarbaşı’nın 30–40 yıllık apartmanlarında panoya röle eklemek bazen yarım saatlik, bazen bir günlük iştir. Farkı belirleyen eski kablolar ve ortak kullanılmış nötrlerdir.',
+    intro:
+      'Pınarbaşı’nda kapısını çaldığımız eski dairelerin bir bölümünde sigorta kutusu hâlâ sayacın yanında, porselen buşonludur. Buşon atınca içine tel sarıp idare edenler de olur; o tel atması gereken yerde atmaz, kabloyu yakar. Bu evlerde sigorta, şalter ve kaçak akım korumasını nasıl toparladığımızı sırasıyla yazdık.',
+    sections: [
+      {
+        h: 'Buşona tel sarmak neden tehlikeli?',
+        p: [
+          'Kısa cevap: sigortanın görevi kablodan önce kopmaktır. Kalın tel kopmaz, onun yerine duvarın içindeki ince kablo ısınır.',
+          'Buşonların yerine otomatik sigorta konur. Değeri kablonun kalınlığına göre seçilir; aydınlatmada genellikle 10, priz hattında 16 amper. “Daha az atsın” diye 25 amper takmak, tel sarmanın başka bir halidir.',
+        ],
+      },
+      {
+        h: 'Şalter tamir edilir mi, değişir mi?',
+        p: [
+          'Gevşeyen klemens sıkılır, kararan kablo ucu yenilenir; bu tamirdir. Kolu yerinde durmayan, gövdesi erimiş ya da içinden cızırtı gelen şalterin içi açılıp düzeltilmez, yenisi takılır.',
+          'Elinizin tersini kapağı kapalı panonun üstüne yaklaştırdığınızda sıcaklık hissediyorsanız şalterin bağlantısı ısınıyordur. Yükü azaltın ve baktırın.',
+        ],
+      },
+      {
+        h: 'Eski tesisata kaçak akım rölesi montajı',
+        p: [
+          'Eski dairelerde iki odanın nötrü tek noktada birleştirilmiş olabilir. Bu haliyle takılan röle sebepsiz atar. Önce hatları buat buat ayırır, sonra röleyi bağlarız.',
+          'Topraklama yoksa röle yine takılır ve takılmalıdır. Fakat çamaşır makinesi, fırın ve banyo için toprak hattı ayrıca çekilmelidir. Nötrden prize köprü atıp “toprak” demek çok tehlikelidir; gördüğümüz yerde söküyoruz.',
+        ],
+      },
+      {
+        h: 'Röle takıldıktan sonra atıyorsa ya da tutmuyorsa',
+        p: [
+          'Kablo izolasyonu yaşlanmışsa kaçak birkaç hatta dağılmış olur. Röle bazen hiç tutmaz, bazen yalnızca rutubetli günlerde, ara ara atar. En kötü hattı ölçüp önce onu yeniler, bütçeniz elveriyorsa kalanını sıraya koyarız.',
+          'Pınarbaşı’na dükkanımız yakın. Röle yenileme ve sigorta işleri için 0506 254 76 78’i 08:00–23:00 arasında arayın, ücreti görüp ölçtükten sonra, işe başlamadan söyleyelim.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Bütün tesisatı yenilemeden sadece pano değişir mi?', a: 'Değişir. Kablolar ölçümde sağlam çıkarsa pano, sigorta ve röleyi yenilemek yeterli olabilir; zayıf çıkan hat varsa size gösteririz.' },
+      { q: 'Alüminyum kabloya yeni sigorta bağlanır mı?', a: 'Doğrudan bakırla burularak bağlanmaz, zamanla ısınır. Uygun klemens kullanılır; imkân varsa o hat bakır kabloyla değiştirilir.' },
+      { q: 'Kiracıyım, röleyi ben mi taktırmalıyım?', a: 'Ev sahibinizle konuşmanız doğru olur. İsterseniz panonun durumunu ve yapılması gerekeni fotoğraflayıp size göndeririz, ona iletirsiniz.' },
+    ],
+    related: [
+      { label: 'Pınarbaşı Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/pinarbasi-elektrikci' },
+      { label: 'Pınarbaşı Avize Montajı', href: '/rehber/pinarbasi-avize-takma-eski-tavan' },
+      { label: 'Sincan Sigorta ve Ana Şalter', href: '/sincan-sigorta-ana-salter' },
+      { label: 'Sincan Kaçak Akım Rölesi', href: '/sincan-kacak-akim-rolesi' },
+    ],
+  },
+  {
+    slug: 'plevne-kacak-akim-rolesi-tutmuyor',
+    title: 'Sincan Plevne Elektrikçi 0506 254 76 78 | Kaçak Akım Rölesi Tutmuyor',
+    description:
+      'Sincan Plevne’de kaçak akım rölesi tutmuyor, kaldırınca hemen düşüyor mu? Bütün sigortalar inikken bile tutmayan rölenin sebebi ve yapılacaklar. Usta anlatıyor: 0506 254 76 78.',
+    keyword: 'Plevne kaçak akım rölesi',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/plevne-kacak-akim-rolesi-tutmuyor.webp',
+    imageAlt: 'Plevne elektrikçi: usta sigorta panosundaki bağlantıları kontrol ediyor',
+    excerpt:
+      'Kolu kaldırıyorsunuz, parmağınızı çekmeden düşüyor. Sigortaları indirdiniz, yine tutmuyor. İşte çoğu kişinin “röle bozuldu” dediği, ama çoğu zaman nötrden çıkan arıza.',
+    intro:
+      'Kaçak akım rölesi tutmuyorsa evde ışık da priz de yoktur; insan paniğe kapılıp kolu on kere kaldırır. Yapmayın, kol kırılır. Plevne’deki orta yaşlı dairelerde bu arızanın birkaç belli sebebi var ve bir kısmını telefonda beraber eleyebiliriz.',
+    sections: [
+      {
+        h: 'Dört adımda sebebi daraltın',
+        p: [
+          'Bir: bütün sigortaları indirin. İki: röleyi önce sonuna kadar aşağı bastırın, sonra kaldırın; birçok röle tam aşağı inmeden kurulmaz. Üç: tuttuysa sigortaları tek tek açın. Dört: hangisinde düştüyse onu kapalı bırakıp diğerlerini kullanın.',
+          'Elinizin ıslak olmadığından, yerin kuru olduğundan emin olun. Panonun kapağını sökmeyin; bu dört adım için gerek yok.',
+        ],
+      },
+      {
+        h: 'Sigortalar inik ama röle yine tutmuyor',
+        p: [
+          'Kısa cevap: nötr kablosu bir yerde toprağa değiyor olabilir. Tek kutuplu sigortalar yalnızca fazı keser, nötr bağlı kalır. Kaçak nötrdeyse sigorta indirmek onu ayırmaz.',
+          'Böyle bir durumda rölenin çıkışını söker, boşta tutup tutmadığına bakarız. Boşta tutuyorsa röle sağlamdır; nötrleri tek tek ayırarak arızalı hattı buluruz. Boşta da tutmuyorsa röle bozulmuştur, yenisini takarız.',
+        ],
+      },
+      {
+        h: 'Cihazın fişini çekmek neden önemli?',
+        p: [
+          'Düğmesinden kapalı makine hâlâ prize bağlıdır. Rezistansı su almış bir çamaşır makinesi çalışmıyorken bile nötr üzerinden röleyi düşürebilir. Bu yüzden kapatmak yetmez, fiş çekilir.',
+          'Sırayı şöyle izleyin: çamaşır ve bulaşık makinesi, termosifon, fırın, su ısıtıcısı, sonra balkondaki cihazlar.',
+        ],
+      },
+      {
+        h: 'Plevne Caddesi’ndeki dükkanlarda',
+        p: [
+          'Dükkanda röle tutmuyorsa soğutucu, tabela ve kepenk motoru ilk şüphelilerdir. Dolaptaki malın bozulmaması için sağlam hattı ayırıp önce soğutucuyu devreye almaya çalışırız, arızanın kalanına sonra bakarız.',
+          'Rölesiz panoya montaj, eski rölenin yenilenmesi, ara ara atan röle, sigorta ve şalter tamiri işlerine de geliyoruz. Telefon: 0506 254 76 78, her gün 08:00–23:00.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Kaçak akım rölesi hiç kalkmıyor, kolu boşta gibi. Bozuk mu?', a: 'Önce kolu tam aşağı bastırıp yeniden kaldırın. Yine boşta geziyorsa mekanizması kırılmış olabilir, röle değiştirilir.' },
+      { q: 'Röleyi aradan çıkarıp elektrik verir misiniz?', a: 'Hayır. Arızalı hattı ayırır, kalan hatları röle korumasıyla çalıştırırız. Rölesiz bırakmak can güvenliğini ortadan kaldırır.' },
+      { q: 'Röle tutmuyorsa 186’yı mı aramalıyım?', a: 'Komşuda elektrik varsa sorun sizin tesisatınızdadır, elektrikçi bakar. Sokakta kimsede yoksa 186’yı arayın.' },
+      { q: 'Telefonda çözülebilir mi?', a: 'Sebep bir cihazsa bazen evet: fişi çekilir, röle tutar. Arıza hatta ya da röledeyse yerinde ölçmek gerekir.' },
+    ],
+    related: [
+      { label: 'Plevne Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/plevne-elektrikci' },
+      { label: 'Plevne Avize Montaj Ustası', href: '/rehber/plevne-avize-montaj-ustasi' },
+      { label: 'Sincan Kaçak Akım Rölesi', href: '/sincan-kacak-akim-rolesi' },
+      { label: 'Elektrik Arıza Tespiti', href: '/hizmetler/elektrik-ariza' },
+    ],
+  },
+  {
+    slug: 'fatih-sigorta-salter-tamiri-kacak-akim-rolesi',
+    title: 'Sincan Fatih Sigorta Şalter Tamiri 0506 254 76 78 | Hangisi Attı: Sigorta, Şalter, Röle?',
+    description:
+      'Sincan Fatih’te elektrik gitti, panoda bir kol inik ama hangisi? Sigorta, ana şalter ve kaçak akım rölesini ayırın; tamir, montaj ve yenileme için ustaya ulaşın: 0506 254 76 78.',
+    keyword: 'Sincan Fatih sigorta şalter tamiri',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/fatih-sigorta-salter-tamiri-kacak-akim-rolesi.webp',
+    imageAlt: 'Sincan Fatih sigorta şalter tamiri: renkli kabloları düzenlenmiş iki sıralı sigorta panosu',
+    excerpt:
+      'Telefonda “şalter attı” denince üç ayrı arıza olabilir. Fatih’teki ev ve atölyelerde inen kolun hangisi olduğunu bilmek, işin yarısını daha biz yola çıkmadan çözer.',
+    intro:
+      'Halk arasında panodaki her şeyin adı şalterdir. Oysa sigorta fazla akıma, kaçak akım rölesi toprağa kaçan akıma bakar; ana şalter ise evin tamamını açıp kapatır. Fatih Mahallesi’nde aynı sokakta hem toplu konut dairesi hem torna atölyesi bulunduğu için üçünün arızasına da aynı gün içinde rastlayabiliyoruz.',
+    sections: [
+      {
+        h: 'İnen kolu tanıyın',
+        p: [
+          'Üzerinde B16, C16, C10 gibi yazı olan dar eleman sigortadır. Yanında küçük bir test düğmesi ve “30 mA” yazısı bulunan geniş eleman röledir. En başta duran, düğmesi olmayan geniş kol çoğunlukla ana şalterdir.',
+          'Bazı panolarda ikisi bir aradadır: hem sigorta hem kaçak akım görevi gören birleşik eleman. Kararsız kalırsanız fotoğrafını gönderin, hangisi olduğunu söyleyelim.',
+        ],
+      },
+      {
+        h: 'Sigorta anında mı, dakikalar sonra mı atıyor?',
+        p: [
+          'Kısa cevap: kaldırır kaldırmaz “pat” diye düşen sigorta kısa devreyi, on beş yirmi dakika sonra düşen sigorta fazla yükü anlatır.',
+          'Kısa devrede o hattın lambası, prizi ve ek yeri aranır; duvara çakılmış bir çivi bile sebep olabilir. Fazla yükte ise hat bölünür. İkisinde de daha büyük sigorta takmak çözüm değildir.',
+        ],
+      },
+      {
+        h: 'Röle attıysa su ve cihaz arayın',
+        p: [
+          'Fatih’in bahçeli evlerinde sulama pompası ve garaj prizi, dairelerde çamaşır makinesi ile banyo armatürü öne çıkar. Röle sürekli atıyorsa kaçak yerindedir. Tutmuyorsa hat ya da cihaz devreden çıkarılmadan kurulmaz. Ara ara atıyorsa nemi ve saatli çalışan cihazları izlemek gerekir.',
+          'Panoda hiç röle yoksa montajını, test düğmesine cevap vermeyen röle varsa yenilenmesini öneririz.',
+        ],
+      },
+      {
+        h: 'Atölyede üç fazlı şalter sorunu',
+        p: [
+          'Kaynak makinesi ya da kompresör çalışınca şalter açıyorsa ayar değeri, kablo kesiti ve kontaklar birlikte incelenir. Tek fazı yanık bir şalter motoru iki fazda çalıştırır; motor uğuldar, ısınır, sonunda yanar.',
+          'Şalteri değiştirirken üç fazdaki akımı da ölçüyoruz. İşinizi durdurmamak için atölyelere sabah erken ya da kapanıştan sonra da randevu veriyoruz. Arayacağınız numara 0506 254 76 78; mesaimiz 08:00’de başlar, 23:00’te biter.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Panoda her şey yukarıda ama elektrik yok, neden?', a: 'Kol yukarıda görünse de şalterin iç kontağı yanmış ya da bir klemens kopmuş olabilir. Komşuda elektrik varsa panonun giriş ve çıkışı ölçülmelidir.' },
+      { q: 'B tipi ile C tipi sigorta arasındaki fark ne?', a: 'B tipi ani akımda daha erken açar, ev prizleri ve aydınlatma için uygundur. C tipi kalkışta yüksek akım çeken motor gibi yüklerde kullanılır.' },
+      { q: 'Sigorta değişimini kendim yapabilir miyim?', a: 'Önermeyiz. Ana şalter kapalıyken bile giriş uçlarında elektrik vardır; yanlış değerde sigorta da kabloyu korumasız bırakır.' },
+    ],
+    related: [
+      { label: 'Fatih Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/fatih-elektrikci' },
+      { label: 'Sincan Fatih Avize Montajı', href: '/rehber/fatih-sarkit-avize-montaji' },
+      { label: 'Isıtıcıyı Açınca Atan Sigorta', href: '/rehber/sincan-fatih-elektrikci-isitici-sigorta-atiyor' },
+      { label: 'Sincan Sigorta ve Ana Şalter', href: '/sincan-sigorta-ana-salter' },
+    ],
+  },
+  {
+    slug: 'cayyolu-avize-montaji-yuksek-tavan-kristal-sarkit',
+    title: 'Çayyolu Avize Montajı 0506 092 58 16 | Yüksek Tavana Kristal ve Sarkıt Avize',
+    description:
+      'Çayyolu’nda dubleks boşluğuna, merdivene ya da yüksek salona avize montajı: ağırlık, askı, zincir boyu ve iskele nasıl planlanır? Avize montaj ustası anlatıyor: 0506 092 58 16.',
+    keyword: 'Çayyolu avize montajı',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/cayyolu-avize-montaji-yuksek-tavan-kristal-sarkit.webp',
+    imageAlt: 'Çayyolu avize montajı: gizli ışıklı asma tavandan sarkan kristal avize',
+    excerpt:
+      'Beş metrelik boşluğa avize asmak, salona lamba takmaya benzemez. Çayyolu’ndaki dublekslerde ağır avizeyi nasıl taşıttığımızı, boyunu nasıl ayarladığımızı ve temizliğini nasıl düşündüğümüzü yazdık.',
+    intro:
+      'Dubleks evin en gösterişli yeri çoğu zaman merdiven boşluğudur; avizesi de en zor takılan avizedir. Hem ağırdır hem merdiven basamağının üstüne ayak basacak düz zemin yoktur. Çayyolu’nda bu işe avizeyle değil, tavanla başlarız.',
+    sections: [
+      {
+        h: 'Avizenin kilosunu öğrenmeden delik açmayız',
+        p: [
+          'Kısa cevap: kutunun üstünde yazan ağırlık, askının seçimini belirler. Kristal modeller on beş, yirmi kiloyu kolayca bulur.',
+          'Betona çelik dübel ve kapalı halka takar, avizeyi asmadan önce askının sağlamlığını yükle deneriz. Avize asla elektrik kablosuna yük bindirmez; kablo boşta, zincir gergin durur.',
+        ],
+      },
+      {
+        h: 'Zincir boyu gözle değil, metreyle ayarlanır',
+        p: [
+          'Merdiven boşluğunda avizenin altı, üst kattan bakınca da alt kattan bakınca da dengeli görünmelidir. Genellikle alt ucu, üst kat döşemesinin biraz üstünde ya da hizasında bırakırız. Basamaktan geçenin başına değmemesi için en az iki metre yirmi santim boşluk ararız.',
+          'Kesmeden önce avizeyi geçici boyda tutar, siz aşağıdan bakarsınız. Zincir bir kez kesildi mi geri dönüş zordur.',
+        ],
+      },
+      {
+        h: 'Işık gücü ve kumanda',
+        p: [
+          'On beş yirmi ampullü avizede LED ampul kullanmak hem ısıyı hem tüketimi düşürür. Ampulleri iki gruba ayırıp iki düğmeye bağlarsak akşam yarısı, misafirde tamamı yanar. Kısmak isterseniz ampulün de anahtarın da dimmere uygun olması gerekir.',
+          'Alt katta ve üst katta ayrı düğmeden yönetmek için vaviyen bağlantı yapılır. Hat yoksa kablosuz anahtar çözümü duvarı kırmadan işi görür.',
+        ],
+      },
+      {
+        h: 'Diğer odalarda ne takıyoruz?',
+        p: [
+          'Yemek masası üstüne sarkıt avize, yatak odasına tavana yapışık avize, çalışma odasına LED avize montajı. Eskisini söküp dübel izini kapatır, yenisini aynı gün asarız. Çayyolu’nda avize takma ve duvar aplikleri için tek ziyaret çoğunlukla yeter.',
+          'Fotoğrafı, kilosunu ve tavan yüksekliğini 0506 092 58 16’ya WhatsApp’tan yazın. Merdiven mi iskele mi gerekeceğini baştan bilir, ücreti ona göre söyleriz. 08:00–23:00 arası buradayız.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Merdiven boşluğuna avize için iskele gerekir mi?', a: 'Yüksekliğe ve basamağın biçimine bağlıdır. Ayarlı merdiven güvenli durmuyorsa küçük bir iskele kurarız; bunu fotoğraftan büyük ölçüde anlarız.' },
+      { q: 'Avize taşlarını siz mi takıyorsunuz?', a: 'Evet, takabiliriz. Çok parçalı kristal avizede bu iş montajdan uzun sürebilir; parça sayısını önceden söylemeniz süreyi doğru vermemizi sağlar.' },
+      { q: 'Asma tavandan ağır avize sarkar mı?', a: 'Alçıpana değil, üstündeki betona bağlanarak sarkar. Askı uzatması alçıpandan geçer, rozet deliği kapatır.' },
+    ],
+    related: [
+      { label: 'Çayyolu Elektrikçi', href: '/hizmet-bolgeleri/cankaya-elektrikci/cayyolu-elektrikci' },
+      { label: 'Avize Montajı', href: '/hizmetler/avize-montaji' },
+      { label: 'Çayyolu Kaçak Akım Rölesi ve Sigorta', href: '/rehber/cayyolu-kacak-akim-rolesi-atiyor-sigorta-salter-tamiri' },
+    ],
+    hideBase: true,
+  },
+  {
+    slug: 'umitkoy-avize-montaji-led-avize-titriyor',
+    title: 'Ümitköy Avize Montajı 0506 092 58 16 | LED Avize Takma ve Titreyen Işık',
+    description:
+      'Ümitköy’de eski avizeyi söküp LED avize taktırmak ya da titreyen, kapalıyken hafif yanan LED avizeyi düzelttirmek mi istiyorsunuz? Montaj ustası anlatıyor: 0506 092 58 16.',
+    keyword: 'Ümitköy avize montajı',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/umitkoy-avize-montaji-led-avize-titriyor.webp',
+    imageAlt: 'Ümitköy LED avize montajı: yemek masası üzerinde çok kollu modern LED avize',
+    excerpt:
+      'Yeni LED avize takıldı ama akşam titriyor, gece kapalıyken belli belirsiz parlıyor. Ümitköy’de avize değiştirirken bu iki sorunun neden çıktığını ve montajda nasıl önlendiğini anlattık.',
+    intro:
+      'Otuz yıllık ampullü avizeyi indirip yerine ince bir LED avize asmak Ümitköy’de en sık yaptığımız aydınlatma işlerinden biri. Avize değişince yalnızca görüntü değişmez; ampulün yerine içinde elektronik sürücü olan bir cihaz gelir. Eski anahtar ve eski dimmer bu cihazla her zaman anlaşamaz.',
+    sections: [
+      {
+        h: 'LED avize neden titrer?',
+        p: [
+          'Kısa cevap: çoğunlukla dimmer uyumsuzdur. Akkor ampul için yapılmış eski dimmer, LED sürücüsünün çektiği küçük akımda düzgün çalışamaz.',
+          'İkinci sebep avizenin kendi sürücüsünün zayıflaması, üçüncüsü tavandaki gevşek klemenstir. Üçünü de ayırmak kolaydır: dimmeri geçici olarak aradan çıkarıp avizeyi doğrudan besler, titremenin sürüp sürmediğine bakarız.',
+        ],
+      },
+      {
+        h: 'Anahtar kapalı, avize hafif yanıyor',
+        p: [
+          'Işıklı anahtarların içindeki minik lamba, devreden çok az akım geçirir. Eski ampul bunu göstermezdi, LED gösterir. Anahtardaki ışığı iptal etmek ya da avizeye küçük bir söndürme elemanı eklemek çözer.',
+          'Anahtar faz yerine nötrü kesiyorsa da aynı belirti görülür. Bu ayrıca tehlikelidir: anahtar kapalıyken duyda elektrik kalır. Montajda ölçer, tersse düzeltiriz.',
+        ],
+      },
+      {
+        h: 'Eskiyi sökme, yeniyi takma sırası',
+        p: [
+          'Sigorta kapatılır, tavanda elektrik olmadığı ölçülür, eski avize indirilir. Kanca sağlamsa ve yeni avize hafifse kullanılabilir; LED avizelerin çoğu kancaya değil, tavana vidalanan sac plakaya oturur.',
+          'Rozet eski boya izini örtmüyorsa bunu size montajdan önce gösteririz. Bazen daha geniş bir rozet, bazen küçük bir boya rötuşu gerekir.',
+        ],
+      },
+      {
+        h: 'Beyaz mı, sarı mı? Kaç vat?',
+        p: [
+          'Salon ve yatak odasında 3000 Kelvin sıcak ışık, mutfakta 4000 Kelvin gün ışığına yakın ton çoğu kişiyi memnun eder. Kumandalı modellerde ikisi arasında geçiş yapılır.',
+          'Ümitköy’de sarkıt avize, tavana yapışık avize ve LED avize montajı için 0506 092 58 16’yı arayabilirsiniz. Avizeyi henüz almadıysanız oda ölçüsünü söyleyin, hangi güçte bakmanız gerektiğini tarif edelim. Her gün 08:00–23:00.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'LED avizenin sürücüsü bozulursa avize atılır mı?', a: 'Genellikle hayır. Aynı çıkış değerinde sürücü bulunursa yalnızca o değişir. LED’lerin kendisi yanmışsa yenilemek daha mantıklı olabilir.' },
+      { q: 'Dimmer kalsın istiyorum, olur mu?', a: 'Avize dimmere uygunsa olur. Eski dimmeri LED uyumlu olanla değiştirir, en düşük seviyeyi titremeyecek şekilde ayarlarız.' },
+      { q: 'Avizeyi siz mi getiriyorsunuz?', a: 'Avizeyi siz seçip alıyorsunuz, biz takıyoruz. Dübel, klemens ve bağlantı parçaları yanımızda olur.' },
+    ],
+    related: [
+      { label: 'Ümitköy Elektrikçi', href: '/hizmet-bolgeleri/cankaya-elektrikci/umitkoy-elektrikci' },
+      { label: 'Ümitköy Kaçak Akım Rölesi Yenileme', href: '/rehber/umitkoy-kacak-akim-rolesi-yenileme-montaji' },
+      { label: 'Avize Montajı', href: '/hizmetler/avize-montaji' },
+      { label: 'LED Aydınlatma', href: '/hizmetler/led-aydinlatma' },
+    ],
+    hideBase: true,
+  },
+  {
+    slug: 'baglica-avize-montaji-led-sarkit-tavana-yapisik',
+    title: 'Bağlıca Avize Montajı 0506 092 58 16 | LED, Sarkıt, Tavana Yapışık Avize',
+    description:
+      'Bağlıca’da hangi odaya hangi avize? LED, sarkıt ve tavana yapışık avize montajı, tavan yüksekliği ve doğru yer seçimi. Avize takma ve montaj ustası için: 0506 092 58 16.',
+    keyword: 'Bağlıca avize montajı',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/baglica-avize-montaji-led-sarkit-tavana-yapisik.webp',
+    imageAlt: 'Bağlıca avize montajı: halka LED sarkıt avize ve çizgi LED aydınlatmalı tavan',
+    excerpt:
+      'Yeni eve taşınırken altı yedi avize birden alınır, bir kısmı odasına uymaz. Bağlıca’daki ev ve sitelerde hangi modelin nereye yakıştığını, montajda neyin değiştiğini oda oda yazdık.',
+    intro:
+      'Bağlıca’da yeni eve yerleşenler avizeleri çoğu zaman toplu alır, biz de hepsini aynı gün takarız. Güzel avizenin yanlış odada başa çarptığını ya da dolap kapağını engellediğini de o gün görürüz. Satın almadan önce şu kısa rehbere bakmak iade derdinden kurtarır.',
+    sections: [
+      {
+        h: 'Tavana yapışık avize: alçak tavan ve dolaplı oda',
+        p: [
+          'Tavan yüksekliği iki metre altmış santimin altındaysa ya da gardırop kapağı yukarı kadar açılıyorsa tavana yapışık model seçin. Yatak odası, antre ve çocuk odası için en dertsiz tiptir.',
+          'Montajında kanca kullanılmaz; avizenin sacı en az iki, büyük modelde dört noktadan vidalanır. Tavandaki çıkışın saca denk gelmesi gerekir, yoksa kablo kenardan görünür.',
+        ],
+      },
+      {
+        h: 'Sarkıt avize: masa üstü ve yüksek salon',
+        p: [
+          'Sarkıtın yeri masadır. Altından kimse yürümediği için aşağı inebilir; masa tablasından yetmiş, seksen santim yukarısı hem yüzü aydınlatır hem karşıdakini görmenizi sağlar.',
+          'Masa tavandaki çıkışın altında değilse iki yol vardır: yeni hat çekmek ya da kabloyu dekoratif kancayla kaydırmak. İkincisi daha ucuzdur, birincisi daha temiz durur.',
+        ],
+      },
+      {
+        h: 'LED avize: ince, hafif, ama sürücüsü nefes almalı',
+        p: [
+          'LED avizede ampul değişmez, ışık gövdeye gömülüdür. Hafif olduğu için montajı kolaydır. Dikkat edilecek yer sürücüdür: asma tavanın içine sıkıştırılırsa ısınır, birkaç yıl dayanacakken bir yılda bozulur.',
+          'Bodrum, garaj ya da kapalı teras gibi rutubetli yerlere salon tipi LED avize takmayız; koruma sınıfı uygun armatür isteriz.',
+        ],
+      },
+      {
+        h: 'Toplu montaj günü nasıl geçer?',
+        p: [
+          'Kutuları odalarına dağıtmanız yeterli. Biz panodan sigortayı kapatır, her odada tavanı ve kabloyu kontrol eder, avizeyi asıp anahtarını deneriz. Yedi sekiz avize normal tavanda çoğunlukla bir günde biter.',
+          'Avize takma, sökme ve yer değiştirme için Bağlıca’dan 0506 092 58 16’yı arayın. Avize sayısını ve modellerin fotoğrafını gönderirseniz toplam ücreti gelmeden önce yaklaşık olarak söyleriz. Saat 08:00 ile 23:00 arası ulaşabilirsiniz.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Birden fazla avize taktırınca tek tek mi ücret alıyorsunuz?', a: 'Adedine, modeline ve tavan durumuna bakıp toplam tek ücret söylüyoruz. Aynı gün takılan çok sayıda avizede toplam, ayrı ayrı gelmekten uygun olur.' },
+      { q: 'Tavanda kablo yok, avize takılır mı?', a: 'Takılır. En yakın buattan yeni hat çekeriz; düz tavanda ince bir kanal, asma tavanda içeriden geçiş yeterlidir.' },
+      { q: 'Tavana yapışık avize ile duvar arasında ne kadar boşluk olmalı?', a: 'Odanın ortası esastır. Dolap kapağı ya da kapı açılıyorsa kapağın bittiği yerden en az birkaç santim pay bırakırız.' },
+    ],
+    related: [
+      { label: 'Bağlıca Elektrikçi', href: '/hizmet-bolgeleri/etimesgut-elektrikci/baglica-elektrikci' },
+      { label: 'Etimesgut Avize Montajı', href: '/etimesgut-avize-montaji' },
+      { label: 'Bağlıca Kaçak Akım Rölesi ve Sigorta', href: '/rehber/baglica-kacak-akim-rolesi-sigorta-tamiri' },
+    ],
+  },
+  {
+    slug: 'torekent-avize-montaji-tavana-yapisik-led',
+    title: 'Sincan Törekent Avize Montajı 0506 254 76 78 | Tavana Yapışık ve LED Avize Takma',
+    description:
+      'Sincan Törekent’in yüksek bloklarında avize montajı: beton tavanda delik, tavana yapışık LED avize, üç kablo ve çift anahtar bağlantısı. Avize ustası: 0506 254 76 78.',
+    keyword: 'Törekent avize montajı',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/torekent-avize-montaji-tavana-yapisik-led.webp',
+    imageAlt: 'Törekent avize montajı: usta tavana LED avize takıyor',
+    excerpt:
+      'Törekent’in tünel kalıp bloklarında tavan serttir, yanlış uçla delik açılmaz; yanlış yerden açılırsa kabloya denk gelinir. Beton tavana avizeyi nasıl taktığımızı anlattık.',
+    intro:
+      'Tavandan üç kablo sarkıyor, avizeden iki kablo çıkıyor. Törekent’te kendi avizesini takmaya kalkanların bizi aradığı an genellikle budur. İkinci an ise matkabın betonda iki santim ilerleyip durmasıdır. İkisinin de cevabı basit, yeter ki sigorta kapalı olsun.',
+    sections: [
+      {
+        h: 'Tavandaki üç kablo ne işe yarar?',
+        p: [
+          'Kısa cevap: ikisi anahtardan gelen faz, biri nötrdür. Çift düğmeli anahtarda avizenin yarısını bir düğme, yarısını öteki yakar. Avizede tek giriş varsa fazlardan biri kullanılır, diğeri klemensle kapatılıp yalıtılır.',
+          'Bazı dairelerde üçüncü kablo topraktır ve sarı-yeşildir. Metal gövdeli avizede o da bağlanmalıdır. Renge güvenmeyiz, ölçü aletiyle hangisi olduğuna bakarız.',
+        ],
+      },
+      {
+        h: 'Sert beton, demir ve gömülü boru',
+        p: [
+          'Yüksek bloklarda tavan perde betondur. Darbeli matkap zorlanır, kırıcı-delici ile altı milimlik delik saniyeler içinde açılır. Uç demire denk gelirse birkaç santim yana kayarız; zorlamak hem ucu yakar hem deliği genişletir.',
+          'Elektrik borusu tavanda düz gitmeyebilir. Avize çıkışının anahtara bakan yönünde delik açmaktan kaçınırız, çünkü kablo çoğunlukla o hattadır.',
+        ],
+      },
+      {
+        h: 'Neden tavana yapışık avize çok tercih ediliyor?',
+        p: [
+          'Standart daire yüksekliğinde geniş salon dışında sarkıt avize yer kaplar. Tavana yapışık LED avize ise başınızın üstünde pay bırakır, tozu az tutar, ışığı odaya yayar. Kare modelde duvara paralel durması için ölçüyü duvardan alır, vidayı en son sıkarız.',
+          'Mutfak masası ya da köşe oturma grubu üstüne sarkıt istiyorsanız onu da takıyoruz; boyunu masanıza göre kısaltırız.',
+        ],
+      },
+      {
+        h: 'Taktırmadan önce iki küçük kontrol',
+        p: [
+          'Kutuyu açıp vida, plaka ve kumandanın içinde olduğuna bakın. Bir de avizenin altındaki eşyayı kenara çekin; beton tozu halıya yapışır. Tozu emerek çalışıyoruz ama tedbir iyidir.',
+          'Törekent’e akşam iş çıkışı saatlerinde de geliyoruz. Avize montaj ustası için telefon 0506 254 76 78, haftanın yedi günü 08:00–23:00.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Avize takarken bütün evin elektriği kesilir mi?', a: 'Aydınlatma sigortasını kapatmak yeterlidir, prizler çalışır. Panoda etiket yoksa doğru sigortayı ölçerek buluruz.' },
+      { q: 'Çift anahtarlı odada LED avize tek düğmeyle mi yanar?', a: 'Avizenin tek girişi varsa evet. İki kademeli modellerde iki düğmeyi de kullanabiliriz; boşta kalan düğmeye spot ya da şerit LED bağlanabilir.' },
+      { q: 'Avize takıldıktan sonra sigorta atıyor, neden?', a: 'Kablo plakanın altında sıkışmış ya da faz ile nötr yanlış eşleşmiş olabilir. Sigortayı kapalı bırakın, avizeyi indirip bağlantıyı kontrol edelim.' },
+      { q: 'Akşam avize montajına geliyor musunuz?', a: 'Geliyoruz, 23:00’e kadar çalışıyoruz. Delme işini komşuları rahatsız etmeyecek saate denk getirmeye özen gösteririz.' },
+    ],
+    related: [
+      { label: 'Törekent Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/torekent-elektrikci' },
+      { label: 'Sincan Avize Montajı', href: '/sincan-avize-montaji' },
+      { label: 'Törekent’te Kaçak Akım Rölesi Atıyorsa', href: '/rehber/torekent-elektrikci-kacak-akim-rolesi-atiyor' },
+    ],
+  },
+  {
+    slug: 'pinarbasi-avize-takma-eski-tavan',
+    title: 'Sincan Pınarbaşı Avize Montajı 0506 254 76 78 | Eski Tavana Avize Takma',
+    description:
+      'Sincan Pınarbaşı’nda eski apartman tavanına avize takma: oynayan kanca, dökülen sıva, sertleşmiş kablo. LED, sarkıt ve tavana yapışık avize montajı için usta: 0506 254 76 78.',
+    keyword: 'Pınarbaşı avize montajı',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/pinarbasi-avize-takma-eski-tavan.webp',
+    imageAlt: 'Pınarbaşı avize ve LED montajı: yenilenmiş tavanda gizli ışık ve çizgi LED',
+    excerpt:
+      'Otuz yıllık kanca yeni avizeyi taşır mı? Pınarbaşı’nın eski dairelerinde avizeyi asmadan önce tavanı, kancayı ve kabloyu nasıl yokladığımızı, neyi yenilediğimizi anlattık.',
+    intro:
+      'Eski apartmanda avize indirildiğinde altından bazen sürpriz çıkar: sıvaya gömülmüş bir çengel, bantla sarılmış iki kablo, etrafı kabarmış bir delik. Pınarbaşı’nda avize takma işinin kendisi yarım saattir; onu yıllarca güvenle orada tutacak hazırlık ise asıl ustalıktır.',
+    sections: [
+      {
+        h: 'Eski kancaya güvenilir mi?',
+        p: [
+          'Kısa cevap: oynuyorsa hayır. Kancayı elle çevirip aşağı doğru çekeriz; dönüyor ya da toz döküyorsa iptal ederiz. Yanına, sağlam betona yeni bir askı noktası açarız.',
+          'Asmolen döşemede boşluğa denk gelen dübel tutmaz. Matkap aniden boşa çıkarsa bunu anlar, boşluk için yapılmış açılır askı kullanır ya da kirişe kayarız.',
+        ],
+      },
+      {
+        h: 'Kablo sertleşmiş, dokununca çatlıyor',
+        p: [
+          'Yıllarca sıcak ampulün üstünde duran kablonun plastiği kurur. Büküldüğünde kırılıyorsa ucunu kısaltıp ısıya dayanıklı makaron geçiririz. Boyu yetmiyorsa ilk buata kadar yenileriz.',
+          'Bantla sarılmış eki açıp yaylı klemens takarız. Alüminyum kabloda bakıra uygun ara klemens kullanılır. Bunlar küçük parçalardır ama yanık kokusunu önleyen de bunlardır.',
+        ],
+      },
+      {
+        h: 'Eski tavana hangi avize yakışır?',
+        p: [
+          'Sıva zayıfsa hafif bir LED avize en doğru tercihtir. Tavana yapışık model, geniş gövdesiyle eski rozetin izini ve küçük çatlakları da örter. Ağır sarkıt avize istiyorsanız takarız, ama önce betondaki tutunma noktasını sağlama alırız.',
+          'Tavanı alçıpanla yenileyecekseniz bizi kaplama kapanmadan çağırın. Avize askısını ve spot kablolarını o sırada bırakmak, sonradan tavan kesmekten çok daha kolaydır.',
+        ],
+      },
+      {
+        h: 'Takma işi bitince neyi deneriz?',
+        p: [
+          'Anahtarı birkaç kez açıp kapatır, avizeyi hafifçe sallayıp askıyı yoklar, metal gövdede kaçak olup olmadığını ölçeriz. Topraksız eski hatlarda bu son ölçüm önemlidir.',
+          'Pınarbaşı’nda avize montajı ve sökümü için 0506 254 76 78’i arayın. Dükkanımız Sincan’da olduğundan kısa işlere de gün içinde uğrayabiliyoruz; 08:00–23:00 arası telefonumuz açık.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Avize takarken sıva dökülürse kapatıyor musunuz?', a: 'Delik çevresindeki küçük kopmaları alçıyla kapatır, rozetin altında bırakırız. Geniş dökülmelerde boya ustası gerekir, montajdan önce söyleriz.' },
+      { q: 'Metal avizeye dokununca karıncalanma oluyor, neden?', a: 'Gövdeye elektrik kaçıyor olabilir. Sigortayı kapatın, avizeye dokunmayın. Sıkışmış kablo ya da bozuk duy bulunup değiştirilmelidir.' },
+      { q: 'Eski avizemi başka odaya takar mısınız?', a: 'Takarız. Sökerken duylarını ve kablosunu gözden geçirir, yıpranan parçayı yenileyerek yeni yerine asarız.' },
+    ],
+    related: [
+      { label: 'Pınarbaşı Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/pinarbasi-elektrikci' },
+      { label: 'Sincan Avize Montajı', href: '/sincan-avize-montaji' },
+      { label: 'Pınarbaşı Sigorta Şalter Tamiri', href: '/rehber/pinarbasi-sigorta-salter-tamiri-kacak-akim-rolesi-montaji' },
+    ],
+  },
+  {
+    slug: 'plevne-avize-montaj-ustasi',
+    title: 'Sincan Plevne Avize Montaj Ustası 0506 254 76 78 | Ev ve Dükkana Avize Takma',
+    description:
+      'Sincan Plevne’de avize montaj ustası arayanlara: gelmeden önce ne hazırlanır, ücret neye göre değişir, ev ve dükkanda montaj nasıl farklıdır? LED ve sarkıt avize: 0506 254 76 78.',
+    keyword: 'Plevne avize montaj ustası',
+    date: '2026-12-27',
+    readingMin: 4,
+    image: '/images/rehber/plevne-avize-montaj-ustasi.webp',
+    imageAlt: 'Plevne avize montaj ustası: mekân tavanına asılmış renkli sarkıt avizeler',
+    excerpt:
+      'Usta çağırmadan önce üç fotoğraf ve bir ölçü, hem süreyi hem ücreti netleştirir. Plevne’de ev ve dükkan için avize montajını baştan sona nasıl yürüttüğümüzü okuyun.',
+    intro:
+      '“Bir avize takılacak, ne tutar?” Bu soruya telefonda doğru cevap verebilmemiz için avizeyi, tavanı ve çıkışı görmemiz gerekir. Üç fotoğraf yeter. Plevne’den arayanlara ne sorduğumuzu, neden sorduğumuzu ve kapıya geldiğimizde ne yaptığımızı açık açık yazdık.',
+    sections: [
+      {
+        h: 'Aramadan önce çekilecek üç fotoğraf',
+        p: [
+          'Birincisi avizenin kutusu; model, ağırlık ve vat bilgisi üstündedir. İkincisi tavandaki kablo çıkışı, yakından. Üçüncüsü odanın geneli; tavanın yüksekliği ve altındaki eşya görünsün.',
+          'Avize kuruluma hazır mı, kolları takılacak mı, onu da yazın. Parça parça gelen avizenin toplanması bazen asılmasından uzundur.',
+        ],
+      },
+      {
+        h: 'Ücreti ne değiştirir?',
+        p: [
+          'Avizenin ağırlığı ve parça sayısı, tavanın betonarme ya da alçıpan oluşu, yükseklik ve yeni hat gerekip gerekmediği. Hazır çıkışa tavana yapışık bir avize takmak en kısa iştir. Çıkışı masanın üstüne taşıyıp sarkıt asmak ise en çok emek isteyenidir.',
+          'Tutarı baştan söyleriz. Yerinde fotoğrafta görünmeyen bir sorun çıkarsa önce size gösterir, onayınızı almadan devam etmeyiz.',
+        ],
+      },
+      {
+        h: 'Dükkana avize ve sarkıt',
+        p: [
+          'Kafe, kuaför ve butikte lambalar sıra halinde asılır; bir santimlik boy farkı hemen göze çarpar. Tavana ip çeker, bütün sarkıtları aynı çizgiye göre ayarlarız.',
+          'Plevne Caddesi’ndeki işyerlerinde montajı açılıştan önce ya da kapanıştan sonra yapabiliriz. Uzun saat yanacağı için LED tercih edilmesini, vitrinle salonun ayrı düğmede olmasını öneririz.',
+        ],
+      },
+      {
+        h: 'İyi montajı nasıl anlarsınız?',
+        p: [
+          'Rozet tavana tam oturur, arada kablo görünmez. Avizeyi hafifçe ittiğinizde yalnızca zinciri salınır, tavandaki parça kıpırdamaz. Işık titremez, anahtardan cızırtı gelmez.',
+          'Plevne’de LED avize montajı, avize takma, sökme ve taşıma için 0506 254 76 78 numarasındayız. Sabah 08:00’den akşam 23:00’e kadar arayabilir ya da fotoğrafları WhatsApp’tan atabilirsiniz.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'İnternetten aldığım avizeyi takar mısınız?', a: 'Takarız. Gelmeden kutuyu açıp kırık ya da eksik parça olmadığına bakın; eksikse boşuna gelmemiş oluruz.' },
+      { q: 'Tek bir avize için gelir misiniz?', a: 'Geliriz. Plevne dükkanımıza yakın olduğu için tek avize işini gün içindeki programa ekleyebiliyoruz.' },
+      { q: 'Montaj sırasında evde olmam gerekiyor mu?', a: 'Yerini ve boyunu onaylamanız için bir yetişkinin bulunması iyi olur. Sonrasında avizeyi yanınızda çalıştırıp teslim ederiz.' },
+    ],
+    related: [
+      { label: 'Plevne Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/plevne-elektrikci' },
+      { label: 'Sincan Avize Montajı', href: '/sincan-avize-montaji' },
+      { label: 'Plevne’de Kaçak Akım Rölesi Tutmuyorsa', href: '/rehber/plevne-kacak-akim-rolesi-tutmuyor' },
+      { label: 'Mağaza Elektrik Tesisatı', href: '/hizmetler/magaza-elektrik-tesisati' },
+    ],
+  },
+  {
+    slug: 'fatih-sarkit-avize-montaji',
+    title: 'Sincan Fatih Avize Montajı 0506 254 76 78 | Sarkıt, LED ve Kumandalı Avize',
+    description:
+      'Sincan Fatih’te toplu konut dairesine ya da müstakil eve avize montajı: ahşap tavanda askı, kumandalı avize ayarı, sarkıt boyu. LED ve tavana yapışık avize ustası: 0506 254 76 78.',
+    keyword: 'Sincan Fatih avize montajı',
+    date: '2026-12-27',
+    readingMin: 5,
+    image: '/images/rehber/fatih-sarkit-avize-montaji.webp',
+    imageAlt: 'Sincan Fatih LED montajı: çizgi LED ve gizli ışıkla aydınlatılmış salon tavanı',
+    excerpt:
+      'Fatih’te bir gün onuncu kattaki daireye, ertesi gün ahşap tavanlı müstakil eve avize takıyoruz. Tavan değişince askı da değişir. Kumandalı avizede yaşanan aksilikleri de ekledik.',
+    intro:
+      'Fatih Mahallesi iki ayrı ev tipini bir arada barındırır: beton tavanlı toplu konutlar ve bahçeli, çatısı ahşap müstakil evler. Aynı avize ikisine aynı vidayla takılmaz. Hangi tavanda ne kullandığımızı ve kumandalı modellerin sık çıkan sorunlarını anlatıyoruz.',
+    sections: [
+      {
+        h: 'Müstakil evde lambri ve ahşap tavan',
+        p: [
+          'Kısa cevap: lambri yalnızca kaplamadır, avizeyi taşımaz. Yükü üstündeki ahşap kirişe vermek gerekir. Kirişi vurarak ve ince uçla yoklayarak bulur, vidalı kancayı oraya sıkarız.',
+          'Avize iki kirişin arasına denk geliyorsa çatı arasından iki kirişe basan bir tahta atarız. Ahşaba yakın bağlantılarda kabloyu boru içinde tutar, eki kapalı buatta yaparız. Isınan akkor ampul yerine LED kullanmak burada ayrıca önemlidir.',
+        ],
+      },
+      {
+        h: 'Sarkıt avizenin boyunu eşya belirler',
+        p: [
+          'Yuvarlak masada tek sarkıt ortaya gelir. Uzun masada iki ya da üç küçük sarkıt, uçlardan eşit pay bırakılarak dizilir. Oturma grubunun üstünde ise ayağa kalkınca çarpmamak için daha kısa bırakılır.',
+          'Çelik halatlı modeller sonradan da ayarlanabilir. Yine de halatı kesmeden önce sizi masaya oturtur, ışık göze geliyor mu diye sorarız.',
+        ],
+      },
+      {
+        h: 'Kumandalı avize komut almıyorsa',
+        p: [
+          'Kumandalı avizenin duvar anahtarı açık kalmalıdır; kapalıysa alıcısına elektrik gitmez. Pil değiştiği halde çalışmıyorsa kumandanın yeniden eşleştirilmesi gerekir. Modele göre anahtarı aç-kapa yapıp birkaç saniye içinde tuşa basmak yeterlidir.',
+          'Işık kendi kendine renk değiştiriyorsa anahtar kısa süre kapatılıp açıldığında kademe atlayan bir modeldir, arıza sayılmaz. Hiç yanmıyorsa alıcı ya da sürücü ölçülür.',
+        ],
+      },
+      {
+        h: 'Fatih’te aynı ziyarette yaptıklarımız',
+        p: [
+          'Tavana yapışık avize, LED avize montajı, spot, duvar apliği ve balkon armatürü. Birkaç odanın avize takma işini birleştirmek hem sizin gününüzü bölmez hem toplam ücreti düşürür.',
+          'Randevu için 0506 254 76 78. Sabah sekizden gece on bire kadar arayabilirsiniz; tavanın ahşap mı beton mu olduğunu söylemeniz doğru askıyla gelmemize yeter.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Lambri tavana kaç kiloluk avize takılır?', a: 'Kilo sınırını lambri değil, bağlandığı kiriş belirler. Kirişe doğru vidalanan askı ev tipi avizelerin çoğunu taşır; çok ağır modelde kirişi çatı arasından da görmek isteriz.' },
+      { q: 'Kumandalı avizeyi normal anahtarla da açabilir miyim?', a: 'Evet, çoğu model iki şekilde de çalışır. Anahtarı kapatırsanız kumanda yanıt vermez, tekrar açmanız gerekir.' },
+      { q: 'Üç sarkıtı tek kablodan besleyebilir misiniz?', a: 'Evet. Uzun bir rozet altında ya da kısa kanalla dağıtır, hepsini tek düğmeye bağlarız; isterseniz ortadakini ayırırız.' },
+    ],
+    related: [
+      { label: 'Fatih Elektrikçi', href: '/hizmet-bolgeleri/sincan-elektrikci/fatih-elektrikci' },
+      { label: 'Sincan Avize Montajı', href: '/sincan-avize-montaji' },
+      { label: 'Fatih Sigorta Şalter Tamiri', href: '/rehber/fatih-sigorta-salter-tamiri-kacak-akim-rolesi' },
+      { label: 'LED Aydınlatma', href: '/hizmetler/led-aydinlatma' },
     ],
   },
 ];
